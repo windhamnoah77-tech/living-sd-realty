@@ -326,6 +326,17 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* IMAGE: Coastal home (Unsplash, Allison Huang, Unsplash License) */}
+      <div className="container -mt-2 mb-2">
+        <Image
+          src="/images/coastal-home.jpg"
+          alt="Beachfront home above the surf on the Southern California coast"
+          width={1200}
+          height={600}
+          className="w-full rounded-2xl object-cover max-h-[420px]"
+        />
+      </div>
+
       {/* 55+ COMMUNITIES */}
       <section className="page-section">
         <div className="container">
