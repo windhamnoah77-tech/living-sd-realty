@@ -1,5 +1,10 @@
 @import "tailwindcss";
 
+@theme {
+  --color-gold: #c9a45c;
+  --color-gold-dark: #b8913a;
+}
+
 @layer base {
   html,
   body {

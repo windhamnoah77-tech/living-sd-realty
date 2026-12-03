@@ -65,7 +65,7 @@ export default function Nav() {
           <div className="flex items-center gap-3">
             <Link
               href="/contact"
-              className="hidden xl:inline-flex rounded-2xl border border-black bg-black px-5 py-3 text-sm text-white transition hover:bg-white hover:text-black whitespace-nowrap"
+              className="hidden xl:inline-flex rounded-2xl border border-gold bg-gold px-5 py-3 text-sm text-black transition hover:bg-gold-dark hover:border-gold-dark whitespace-nowrap"
             >
               Get my home&apos;s value
             </Link>
@@ -103,7 +103,7 @@ export default function Nav() {
             ))}
             <Link
               href="/contact"
-              className="mt-2 inline-flex justify-center rounded-2xl border border-black bg-black px-5 py-3 text-sm text-white"
+              className="mt-2 inline-flex justify-center rounded-2xl border border-gold bg-gold px-5 py-3 text-sm text-black"
             >
               Get my home&apos;s value
             </Link>

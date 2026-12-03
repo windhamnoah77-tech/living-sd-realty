@@ -115,7 +115,7 @@ export default function HomePage() {
             <div className="mt-7 flex flex-wrap gap-3">
               <Link
                 href="/contact"
-                className="px-5 py-3 rounded-2xl border border-black bg-black text-white hover:bg-white hover:text-black transition"
+                className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
                 Get my home&apos;s value
               </Link>
@@ -246,7 +246,7 @@ export default function HomePage() {
           <div className="mt-6 flex flex-wrap items-center gap-4 text-sm">
             <Link
               href="/listing-fees"
-              className="px-5 py-3 rounded-2xl border border-black bg-black text-white hover:bg-white hover:text-black transition"
+              className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
             >
               Compare plans and estimate your proceeds
             </Link>
@@ -386,6 +386,17 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* IMAGE: 55+ golf community (Unsplash, Rebekah Mogee, Unsplash License) */}
+      <div className="container -mt-2 mb-2">
+        <Image
+          src="https://images.unsplash.com/photo-1701020832735-20db45473441?fm=jpg&q=80&w=2400"
+          alt="Palm-lined golf course and lake in a Southern California 55+ community"
+          width={1200}
+          height={600}
+          className="w-full rounded-2xl object-cover max-h-[420px]"
+        />
+      </div>
+
       {/* SERVICE AREAS */}
       <section className="page-section bg-neutral-50">
         <div className="container">
@@ -482,7 +493,7 @@ export default function HomePage() {
             <div className="mt-6 flex flex-wrap gap-3">
               <Link
                 href="/contact"
-                className="px-5 py-3 rounded-2xl border border-white bg-white text-black hover:bg-neutral-900 hover:text-white transition"
+                className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
                 Get my home&apos;s value
               </Link>
