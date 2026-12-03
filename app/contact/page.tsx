@@ -39,7 +39,7 @@ export default function ContactPage() {
       });
       setStatus("success");
       setStatusMsg(
-        "Sent. You’ll get a direct reply from Noah with suggested next steps and times."
+        "Sent. You’ll get a direct reply from me with suggested next steps and times."
       );
       form.reset();
     } catch (err) {
@@ -82,7 +82,7 @@ export default function ContactPage() {
                   Typically same day
                 </div>
                 <div className="mt-1 text-neutral-600">
-                  You’ll hear from Noah directly.
+                  You’ll hear from me directly.
                 </div>
               </div>
 
@@ -246,7 +246,7 @@ export default function ContactPage() {
               </button>
 
               <div className="text-xs text-neutral-500">
-                You’ll get a direct reply from Noah. No automated drip.
+                You’ll get a direct reply from me. No automated drip.
               </div>
             </form>
           </section>

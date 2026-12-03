@@ -31,7 +31,7 @@ const steps = [
   },
   {
     h: "Plan the Move With the Sale",
-    p: "Downsizing, moving closer to family or into care: the sale and the move need one timeline. Noah coordinates vendors, clean-out and access when needed.",
+    p: "Downsizing, moving closer to family or into care: the sale and the move need one timeline. I coordinate vendors, clean-out and access when needed.",
   },
 ];
 

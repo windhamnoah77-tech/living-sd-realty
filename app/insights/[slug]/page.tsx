@@ -223,7 +223,7 @@ export default async function InsightPage({
               </h2>
 
               <p className="mt-3 text-neutral-200">
-                Send the address and Noah will reply with a price range, recent sales
+                Send the address and I&apos;ll reply with a price range, recent sales
                 nearby and a plan for your situation. Full-service listings start at 1%.
               </p>
 

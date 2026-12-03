@@ -34,15 +34,15 @@ export const listingPlans = [
     id: "managed",
     name: "Managed Sale",
     rate: 2.5,
-    tagline: "Noah runs the prep, vendors and showings.",
+    tagline: "I run the prep, vendors and showings.",
     includes: [
       "Everything in Market-Ready",
       "Prep plan and budget: repairs, paint, cleaning, staging",
       "Vendor scheduling and oversight",
-      "Showings and open houses run by Noah",
+      "Showings and open houses run by me",
       "Weekly market and pricing updates",
     ],
-    sellerHandles: "You approve the plan and the budget. Noah does the rest.",
+    sellerHandles: "You approve the plan and the budget. I do the rest.",
     featured: true,
   },
   {

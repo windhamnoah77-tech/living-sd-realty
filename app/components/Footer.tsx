@@ -25,7 +25,7 @@ export default function Footer() {
             <div>2535 Camino del Rio S #325, San Diego, CA 92108</div>
           </div>
           <div className="text-neutral-600 mt-2">
-            San Diego County · North County focus
+            Serving all of San Diego County
           </div>
         </div>
 
