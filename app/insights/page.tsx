@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { posts, topics } from "./_posts";
+import ChecklistOffer from "../components/ChecklistOffer";
 
 export const dynamic = "force-dynamic";
 
@@ -185,6 +186,8 @@ export default async function InsightsIndex({
               </article>
             ))}
           </div>
+
+          <ChecklistOffer className="mt-10" />
 
           <div className="mt-10 card p-7 bg-neutral-50">
             <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">

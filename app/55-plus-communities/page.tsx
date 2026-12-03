@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { communities } from "../lib/communities";
 import { site } from "../lib/site";
+import ChecklistOffer from "../components/ChecklistOffer";
 
 const title = "Selling a Home in a San Diego 55+ Community";
 const description =
@@ -119,6 +120,12 @@ export default function FiftyFivePlusPage() {
               </div>
             </div>
           ))}
+        </div>
+      </section>
+
+      <section className="page-section pb-0">
+        <div className="container">
+          <ChecklistOffer defaultId="55plus" heading="Free checklist for 55+ community sellers" />
         </div>
       </section>
 

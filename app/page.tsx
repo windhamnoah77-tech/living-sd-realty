@@ -222,7 +222,7 @@ export default function HomePage() {
             {listingPlans.map((p) => (
               <div
                 key={p.id}
-                className={`card p-7 ${"featured" in p && p.featured ? "border-black" : ""}`}
+                className={`card p-7 ${"featured" in p && p.featured ? "border-2 border-gold" : ""}`}
               >
                 <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">{p.name}</div>
                 <div className="mt-2 brand-serif text-4xl">{p.rate}%</div>
@@ -250,7 +250,7 @@ export default function HomePage() {
           alt="Coastal San Diego home for sale"
           width={1200}
           height={600}
-          className="w-full rounded-2xl object-cover max-h-[480px]"
+          className="w-full rounded-2xl object-cover aspect-[3/2] md:aspect-[16/9]"
         />
       </div>
 
@@ -310,9 +310,14 @@ export default function HomePage() {
                       <span>List, negotiate and close, coordinating with your attorney and CPA.</span>
                     </li>
                 </ol>
-                <Link className="mt-5 inline-block text-sm underline" href="/trust-estate">
-                  Trust & estate services
-                </Link>
+                <div className="mt-5 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+                  <Link className="underline" href="/trust-estate">
+                    Trust & estate services
+                  </Link>
+                  <Link className="underline" href="/checklists">
+                    Free checklist
+                  </Link>
+                </div>
               </div>
               <div className="card p-6 bg-white">
                 <div className="brand-serif text-lg">55+ community homes</div>
@@ -331,9 +336,14 @@ export default function HomePage() {
                       <span>Market to the buyers shopping that community and close on schedule.</span>
                     </li>
                 </ol>
-                <Link className="mt-5 inline-block text-sm underline" href="/55-plus-communities">
-                  55+ communities
-                </Link>
+                <div className="mt-5 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+                  <Link className="underline" href="/55-plus-communities">
+                    55+ communities
+                  </Link>
+                  <Link className="underline" href="/checklists">
+                    Free checklist
+                  </Link>
+                </div>
               </div>
               <div className="card p-6 bg-white">
                 <div className="brand-serif text-lg">A parent's home</div>
@@ -352,9 +362,14 @@ export default function HomePage() {
                       <span>List and sell, with written updates to everyone who needs them.</span>
                     </li>
                 </ol>
-                <Link className="mt-5 inline-block text-sm underline" href="/contact">
-                  Talk through your situation
-                </Link>
+                <div className="mt-5 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+                  <Link className="underline" href="/contact">
+                    Talk through your situation
+                  </Link>
+                  <Link className="underline" href="/checklists">
+                    Free checklist
+                  </Link>
+                </div>
               </div>
               <div className="card p-6 bg-white">
                 <div className="brand-serif text-lg">Divorce sales</div>
@@ -373,9 +388,14 @@ export default function HomePage() {
                       <span>Equal, written updates to both owners from listing to close.</span>
                     </li>
                 </ol>
-                <Link className="mt-5 inline-block text-sm underline" href="/insights/selling-a-house-during-divorce-san-diego">
-                  Selling during a divorce
-                </Link>
+                <div className="mt-5 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+                  <Link className="underline" href="/insights/selling-a-house-during-divorce-san-diego">
+                    Selling during a divorce
+                  </Link>
+                  <Link className="underline" href="/checklists">
+                    Free checklist
+                  </Link>
+                </div>
               </div>
             </div>
           </div>
@@ -389,7 +409,7 @@ export default function HomePage() {
           alt="Beachfront home above the surf on the Southern California coast"
           width={1200}
           height={600}
-          className="w-full rounded-2xl object-cover max-h-[420px]"
+          className="w-full rounded-2xl object-cover aspect-[3/2] md:aspect-[16/9]"
         />
       </div>
 
@@ -448,7 +468,7 @@ export default function HomePage() {
           alt="Bright living room in a San Diego home prepared for sale"
           width={1200}
           height={600}
-          className="w-full rounded-2xl object-cover max-h-[420px]"
+          className="w-full rounded-2xl object-cover aspect-[3/2] md:aspect-[16/9]"
         />
       </div>
 

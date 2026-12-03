@@ -7,6 +7,7 @@ const links = [
   { href: "/opportunities", label: "Opportunities" },
   { href: "/process", label: "Process" },
   { href: "/insights", label: "Insights" },
+  { href: "/checklists", label: "Free Checklists" },
   { href: "/service-areas", label: "Service Areas" },
   { href: "/contact", label: "Contact" },
   { href: "/trust-estate", label: "Trust & Estate" },
