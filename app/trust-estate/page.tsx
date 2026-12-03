@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import ChecklistOffer from "../components/ChecklistOffer";
 
 export const metadata: Metadata = {
   title: "Trust & Estate Real Estate | Trustees & Executors",
@@ -286,6 +287,13 @@ export default function TrustEstatePage() {
               ))}
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* FREE CHECKLIST */}
+      <section className="page-section pb-0">
+        <div className="container">
+          <ChecklistOffer defaultId="trustee" heading="Free checklist for trustees and executors" />
         </div>
       </section>
 

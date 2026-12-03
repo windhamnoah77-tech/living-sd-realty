@@ -222,7 +222,7 @@ export default function HomePage() {
             {listingPlans.map((p) => (
               <div
                 key={p.id}
-                className={`card p-7 ${"featured" in p && p.featured ? "border-black" : ""}`}
+                className={`card p-7 ${"featured" in p && p.featured ? "border-2 border-gold" : ""}`}
               >
                 <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">{p.name}</div>
                 <div className="mt-2 brand-serif text-4xl">{p.rate}%</div>
@@ -250,7 +250,7 @@ export default function HomePage() {
           alt="Coastal San Diego home for sale"
           width={1200}
           height={600}
-          className="w-full rounded-2xl object-cover max-h-[480px]"
+          className="w-full rounded-2xl object-cover aspect-[3/2] md:aspect-[16/9]"
         />
       </div>
 
@@ -389,7 +389,7 @@ export default function HomePage() {
           alt="Beachfront home above the surf on the Southern California coast"
           width={1200}
           height={600}
-          className="w-full rounded-2xl object-cover max-h-[420px]"
+          className="w-full rounded-2xl object-cover aspect-[3/2] md:aspect-[16/9]"
         />
       </div>
 
@@ -448,7 +448,7 @@ export default function HomePage() {
           alt="Bright living room in a San Diego home prepared for sale"
           width={1200}
           height={600}
-          className="w-full rounded-2xl object-cover max-h-[420px]"
+          className="w-full rounded-2xl object-cover aspect-[3/2] md:aspect-[16/9]"
         />
       </div>
 

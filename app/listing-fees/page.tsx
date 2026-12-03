@@ -82,11 +82,11 @@ export default function ListingFeesPage() {
           {listingPlans.map((p) => {
             const featured = "featured" in p && p.featured;
             return (
-              <div key={p.id} className={`card p-7 flex flex-col ${featured ? "border-black" : ""}`}>
+              <div key={p.id} className={`card p-7 flex flex-col ${featured ? "border-2 border-gold" : ""}`}>
                 <div className="flex items-center justify-between">
                   <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">{p.name}</div>
                   {featured && (
-                    <span className="rounded-full bg-black px-3 py-1 text-[10px] uppercase tracking-[0.15em] text-white">
+                    <span className="rounded-full bg-gold px-3 py-1 text-[10px] uppercase tracking-[0.15em] text-black">
                       Recommended
                     </span>
                   )}
