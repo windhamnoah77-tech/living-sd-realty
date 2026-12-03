@@ -176,18 +176,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* IMAGE: Hero banner */}
-      <div className="container -mt-2 mb-2">
-        <Image
-          src="/images/placeholder-1.jpg"
-          alt="Coastal San Diego home for sale"
-          width={1200}
-          height={600}
-          className="w-full rounded-2xl object-cover max-h-[480px]"
-          priority
-        />
-      </div>
-
       {/* VALUE PROPS */}
       <section className="page-section pt-0">
         <div className="container grid md:grid-cols-3 gap-6">
@@ -254,6 +242,17 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* IMAGE: Hero banner */}
+      <div className="container -mt-2 mb-2">
+        <Image
+          src="/images/placeholder-1.jpg"
+          alt="Coastal San Diego home for sale"
+          width={1200}
+          height={600}
+          className="w-full rounded-2xl object-cover max-h-[480px]"
+        />
+      </div>
 
       {/* TRUST SIGNALS */}
       <section className="page-section">
@@ -327,17 +326,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* IMAGE */}
-      <div className="container -mt-2 mb-2">
-        <Image
-          src="/images/placeholder-2.jpg"
-          alt="Bright living room in a San Diego home prepared for sale"
-          width={1200}
-          height={600}
-          className="w-full rounded-2xl object-cover max-h-[420px]"
-        />
-      </div>
-
       {/* 55+ COMMUNITIES */}
       <section className="page-section">
         <div className="container">
@@ -385,6 +373,17 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* IMAGE */}
+      <div className="container -mt-2 mb-2">
+        <Image
+          src="/images/placeholder-2.jpg"
+          alt="Bright living room in a San Diego home prepared for sale"
+          width={1200}
+          height={600}
+          className="w-full rounded-2xl object-cover max-h-[420px]"
+        />
+      </div>
 
       {/* SERVICE AREAS */}
       <section className="page-section bg-neutral-50">
