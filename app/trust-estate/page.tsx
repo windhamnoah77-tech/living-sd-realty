@@ -330,10 +330,10 @@ export default function TrustEstatePage() {
                 Schedule an Intro Call
               </Link>
               <Link
-                href="/opportunities"
+                href="/checklists"
                 className="px-5 py-3 rounded-2xl border border-white/40 text-white hover:border-white transition"
               >
-                View Opportunities
+                Free Trustee Checklist
               </Link>
             </div>
           </div>

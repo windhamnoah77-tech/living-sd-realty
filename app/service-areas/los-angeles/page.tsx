@@ -29,8 +29,8 @@ export default function LosAngelesPage() {
             <Link className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition" href="/contact">
               Schedule an Intro Call
             </Link>
-            <Link className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition" href="/opportunities">
-              View Opportunities
+            <Link className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition" href="/process">
+              See the Process
             </Link>
           </div>
 
