@@ -259,33 +259,48 @@ export default function HomePage() {
         <div className="container">
           <div className="card p-8 md:p-10">
             <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">
-              Trust & estate sales
+              Trust, Probate, 55+ &amp; Divorce Home Sales · San Diego County
             </div>
 
             <div className="mt-3 grid md:grid-cols-2 gap-8 items-start">
               <div>
                 <h2 className="brand-serif text-3xl">Clarity, Not Chaos.</h2>
                 <p className="mt-3 text-neutral-600 max-w-prose">
-                  Selling a home in a trust or estate comes with extra steps: confirming
-                  authority, notifying beneficiaries, disclosures on a home you may never
-                  have lived in. I keep the process organized so the sale holds up later.
+                  Selling a San Diego home in a trust or probate, in a 55+ community, for an
+                  aging parent or during a divorce comes with steps a typical sale doesn&apos;t:
+                  confirming who can sign, court and HOA paperwork, disclosures on a home you may
+                  never have lived in, and several people who all need the same answers.
+                </p>
+                <p className="mt-3 text-neutral-600 max-w-prose">
+                  These are the sales I focus on. I build one clear plan, price the home from
+                  recent comparable sales, and keep every step documented so the sale closes on
+                  schedule and holds up later, whether you&apos;re a trustee, an executor, an heir,
+                  a 55+ homeowner or a co-owner.
                 </p>
 
-                <div className="mt-5 flex flex-wrap gap-4 text-sm">
-                  <Link className="underline" href="/insights/how-to-sell-a-house-in-a-trust-san-diego">
-                    How to Sell a House in a Trust
-                  </Link>
+                <div className="mt-5 flex flex-wrap gap-x-4 gap-y-2 text-sm">
                   <Link className="underline" href="/trust-estate">
-                    Trust & Estate Services
+                    Trust &amp; Probate Sales
+                  </Link>
+                  <Link className="underline" href="/55-plus-communities">
+                    55+ Community Sales
+                  </Link>
+                  <Link className="underline" href="/checklists">
+                    Free Seller Checklists
+                  </Link>
+                  <Link className="underline" href="/listing-fees">
+                    Listing Fees From 1%
                   </Link>
                 </div>
               </div>
 
               <ul className="space-y-3 text-sm text-neutral-700">
-                <li>Representation for trustees, executors and families</li>
-                <li>Coordination with attorneys and CPAs (you stay in control)</li>
-                <li>Pricing backed by recent comparable sales</li>
-                <li>Disclosures, timelines and terms handled carefully, start to close</li>
+                <li>One agent for trust, probate, 55+, family and divorce home sales</li>
+                <li>Coordination with your attorney, CPA, fiduciary and HOA (you stay in control)</li>
+                <li>Pricing backed by recent comparable sales in your neighborhood or community</li>
+                <li>The same written updates for every trustee, heir, family member or co-owner</li>
+                <li>Disclosures, timelines and terms handled carefully, from listing to close</li>
+                <li>Full-service listings starting at 1%</li>
               </ul>
             </div>
 
