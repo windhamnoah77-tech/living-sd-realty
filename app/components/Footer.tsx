@@ -4,7 +4,6 @@ const links = [
   { href: "/", label: "Home" },
   { href: "/listing-fees", label: "1% Listing" },
   { href: "/55-plus-communities", label: "55+ Communities" },
-  { href: "/opportunities", label: "Opportunities" },
   { href: "/process", label: "Process" },
   { href: "/insights", label: "Insights" },
   { href: "/checklists", label: "Free Checklists" },

@@ -99,10 +99,10 @@ export default function InvestorsPage() {
                 Send Buy Box
               </Link>
               <Link
-                href="/opportunities"
+                href="/process"
                 className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
               >
-                View Opportunities
+                See the Process
               </Link>
             </div>
 
@@ -305,10 +305,10 @@ export default function InvestorsPage() {
                 Send Buy Box
               </Link>
               <Link
-                href="/opportunities"
+                href="/process"
                 className="px-5 py-3 rounded-2xl border border-white/40 text-white hover:border-white transition"
               >
-                View Opportunities
+                See the Process
               </Link>
             </div>
           </div>

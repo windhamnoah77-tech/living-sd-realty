@@ -6,6 +6,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import Nav from "./components/Nav";
 import Footer from "./components/Footer";
 import LeadTracking from "./components/LeadTracking";
+import MobileCallBar from "./components/MobileCallBar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -96,6 +97,7 @@ export default function RootLayout({
         </main>
 
         <Footer />
+        <MobileCallBar />
       </body>
     </html>
   );

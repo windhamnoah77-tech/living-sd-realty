@@ -245,8 +245,8 @@ export default function ProcessPage() {
                 No spam deal feed.
               </p>
             </div>
-            <Link href="/opportunities" className="hidden md:inline-flex pill">
-              View Opportunities
+            <Link href="/investors" className="hidden md:inline-flex pill">
+              Investor Services
             </Link>
           </div>
 
