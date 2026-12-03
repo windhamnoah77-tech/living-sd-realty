@@ -53,7 +53,6 @@ export default function ContactPage() {
   // Update these to your actual backup contacts
   const emailPrimary = "noah@blacklabelrealty.com";
   const phonePrimary = "(707) 305-6499";
-  const phoneBackup = "(619) 997-0178"; // change this
 
   return (
     <main className="page-section">
@@ -123,12 +122,6 @@ export default function ContactPage() {
                   Call/Text:{" "}
                   <a className="underline" href={`tel:+17073056499`}>
                     {phonePrimary}
-                  </a>
-                </div>
-                <div>
-                  Backup:{" "}
-                  <a className="underline" href={`tel:${phoneBackup}`}>
-                    {phoneBackup}
                   </a>
                 </div>
               </div>
