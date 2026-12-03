@@ -73,13 +73,13 @@ export const communities: Community[] = [
         },
         {
           h: "Selling a Parent's Home or a Trust Property",
-          p: "Many Oceana sales are handled by adult children or trustees. Noah can manage the clean-out, vendors, access and updates if family lives out of the area.",
+          p: "Many Oceana sales are handled by adult children or trustees. I can manage the clean-out, vendors, access and updates if family lives out of the area.",
         },
       ],
       faq: [
         {
           q: "What is my Oceana home worth?",
-          a: "It depends on your neighborhood, home type, size and condition. Send your address and Noah will reply with recent Oceana sales that match your home and a price range.",
+          a: "It depends on your neighborhood, home type, size and condition. Send your address and I'll reply with recent Oceana sales that match your home and a price range.",
         },
         {
           q: "Should I update my Oceana home before selling?",
@@ -87,11 +87,11 @@ export const communities: Community[] = [
         },
         {
           q: "How long do Oceana homes take to sell?",
-          a: "It varies with price, condition and season. Well-priced, clean homes in popular floor plans tend to move fastest. Noah can share current days-on-market for homes like yours.",
+          a: "It varies with price, condition and season. Well-priced, clean homes in popular floor plans tend to move fastest. I can share current days-on-market for homes like yours.",
         },
         {
           q: "Can you sell my Oceana home for 1%?",
-          a: "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want Noah to run the prep, vendors and move.",
+          a: "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want me to run the prep, vendors and move.",
         },
       ],
     },
@@ -142,13 +142,13 @@ export const communities: Community[] = [
         },
         {
           h: "Selling for a Parent or a Trust",
-          p: "Many Ocean Hills sales are handled by adult children or trustees. Noah can manage the clean-out, vendors, gate access and updates when family lives out of the area.",
+          p: "Many Ocean Hills sales are handled by adult children or trustees. I can manage the clean-out, vendors, gate access and updates when family lives out of the area.",
         },
       ],
       faq: [
         {
           q: "What is my Ocean Hills home worth?",
-          a: "It depends on your floor plan, phase, lot and updates. Send your address and Noah will reply with recent Ocean Hills sales of the same or similar models and a price range.",
+          a: "It depends on your floor plan, phase, lot and updates. Send your address and I'll reply with recent Ocean Hills sales of the same or similar models and a price range.",
         },
         {
           q: "Do golf course lots sell for more in Ocean Hills?",
@@ -160,7 +160,7 @@ export const communities: Community[] = [
         },
         {
           q: "Can you sell my Ocean Hills home for 1%?",
-          a: "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want Noah to run the prep, vendors and move.",
+          a: "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want me to run the prep, vendors and move.",
         },
       ],
     },
@@ -230,13 +230,13 @@ export const communities: Community[] = [
         },
         {
           "h": "Selling for a parent or a trust",
-          "p": "Many Oceana Mission sales are handled by adult children or trustees. Noah can manage the clean-out, vendors, access and updates when family lives out of the area."
+          "p": "Many Oceana Mission sales are handled by adult children or trustees. I can manage the clean-out, vendors, access and updates when family lives out of the area."
         }
       ],
       "faq": [
         {
           "q": "What is my Oceana Mission home worth?",
-          "a": "It depends on your floor plan, parking, location in the community and condition. Send your address and Noah will reply with recent Oceana Mission sales that match your home and a price range."
+          "a": "It depends on your floor plan, parking, location in the community and condition. Send your address and I'll reply with recent Oceana Mission sales that match your home and a price range."
         },
         {
           "q": "Is Oceana Mission part of Oceana?",
@@ -248,7 +248,7 @@ export const communities: Community[] = [
         },
         {
           "q": "Can you sell my Oceana Mission home for 1%?",
-          "a": "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want Noah to run the prep, vendors and move."
+          "a": "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want me to run the prep, vendors and move."
         }
       ]
     }
@@ -318,13 +318,13 @@ export const communities: Community[] = [
         },
         {
           "h": "Selling for a parent or a trust",
-          "p": "Many Peacock Hills sales are handled by adult children or trustees. Noah can manage the clean-out, vendors, access and updates when family lives out of the area."
+          "p": "Many Peacock Hills sales are handled by adult children or trustees. I can manage the clean-out, vendors, access and updates when family lives out of the area."
         }
       ],
       "faq": [
         {
           "q": "What is my Peacock Hills home worth?",
-          "a": "It depends on your size, bedroom count, garage and condition. Send your address and Noah will reply with recent Peacock Hills sales that match your home and a price range."
+          "a": "It depends on your size, bedroom count, garage and condition. Send your address and I'll reply with recent Peacock Hills sales that match your home and a price range."
         },
         {
           "q": "Do I need to update my home before selling?",
@@ -332,11 +332,11 @@ export const communities: Community[] = [
         },
         {
           "q": "How do buyers finance Peacock Hills homes?",
-          "a": "Many buyers pay cash from the sale of a larger home; others use conventional or FHA financing. Noah screens offers for financing strength before you sign."
+          "a": "Many buyers pay cash from the sale of a larger home; others use conventional or FHA financing. I screen offers for financing strength before you sign."
         },
         {
           "q": "Can you sell my Peacock Hills home for 1%?",
-          "a": "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want Noah to run the prep, vendors and move."
+          "a": "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want me to run the prep, vendors and move."
         }
       ]
     }
@@ -406,25 +406,25 @@ export const communities: Community[] = [
         },
         {
           "h": "Selling for a parent or a trust",
-          "p": "Many Rancho Carlsbad sales are handled by adult children or trustees. Noah can manage the clean-out, vendors, access and updates when family lives out of the area."
+          "p": "Many Rancho Carlsbad sales are handled by adult children or trustees. I can manage the clean-out, vendors, access and updates when family lives out of the area."
         }
       ],
       "faq": [
         {
           "q": "What is my Rancho Carlsbad home worth?",
-          "a": "It depends on the age and size of your home, its condition and your lot. Send your address and Noah will reply with recent Rancho Carlsbad sales and a price range."
+          "a": "It depends on the age and size of your home, its condition and your lot. Send your address and I'll reply with recent Rancho Carlsbad sales and a price range."
         },
         {
           "q": "Is selling a manufactured home different from a regular house?",
-          "a": "Somewhat. The paperwork, inspections and financing can differ, especially for how the home is titled. Noah coordinates with escrow so those steps are handled up front."
+          "a": "Somewhat. The paperwork, inspections and financing can differ, especially for how the home is titled. I coordinate with escrow so those steps are handled up front."
         },
         {
           "q": "Can buyers get a mortgage on a Rancho Carlsbad home?",
-          "a": "Often, yes, because the land is owned. Financing depends on the home and how it is recorded, so Noah screens buyer financing before you accept an offer."
+          "a": "Often, yes, because the land is owned. Financing depends on the home and how it is recorded, so I screen buyer financing before you accept an offer."
         },
         {
           "q": "Can you sell my Rancho Carlsbad home for 1%?",
-          "a": "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want Noah to run the prep, vendors and move."
+          "a": "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want me to run the prep, vendors and move."
         }
       ]
     }
@@ -494,25 +494,25 @@ export const communities: Community[] = [
         },
         {
           "h": "Selling for a parent or a trust",
-          "p": "Many Lakeshore Gardens sales are handled by adult children or trustees. Noah can manage the clean-out, vendors, access and updates when family lives out of the area."
+          "p": "Many Lakeshore Gardens sales are handled by adult children or trustees. I can manage the clean-out, vendors, access and updates when family lives out of the area."
         }
       ],
       "faq": [
         {
           "q": "What is my Lakeshore Gardens home worth?",
-          "a": "It depends on the age, size and condition of your home and on current space rent. Send your address and Noah will reply with recent Lakeshore Gardens sales and a price range."
+          "a": "It depends on the age, size and condition of your home and on current space rent. Send your address and I'll reply with recent Lakeshore Gardens sales and a price range."
         },
         {
           "q": "Does the buyer need park approval?",
-          "a": "Usually, yes. Park management typically reviews and approves new residents before closing. Noah helps screen buyers so approval goes smoothly."
+          "a": "Usually, yes. Park management typically reviews and approves new residents before closing. I help screen buyers so approval goes smoothly."
         },
         {
           "q": "Can I sell my home if the title isn't in my name?",
-          "a": "Often, yes, but the title needs to be updated first, for example after a death or a trust transfer. Noah can coordinate that with escrow and your attorney."
+          "a": "Often, yes, but the title needs to be updated first, for example after a death or a trust transfer. I can coordinate that with escrow and your attorney."
         },
         {
           "q": "Can you sell my Lakeshore Gardens home for 1%?",
-          "a": "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want Noah to run the prep, vendors and move."
+          "a": "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want me to run the prep, vendors and move."
         }
       ]
     }
@@ -563,17 +563,17 @@ export const communities: Community[] = [
         },
         {
           h: "Selling for a Parent or a Trust",
-          p: "Many Oaks North sales are handled by adult children or trustees. Noah can manage the clean-out, vendors, access and updates when family lives out of the area.",
+          p: "Many Oaks North sales are handled by adult children or trustees. I can manage the clean-out, vendors, access and updates when family lives out of the area.",
         },
       ],
       faq: [
         {
           q: "What is my Oaks North home worth?",
-          a: "It depends most on your neighborhood, then your home type, size and condition. Send your address and Noah will reply with recent sales in your neighborhood and a price range.",
+          a: "It depends most on your neighborhood, then your home type, size and condition. Send your address and I'll reply with recent sales in your neighborhood and a price range.",
         },
         {
           q: "Which Oaks North neighborhood am I in?",
-          a: "Your HOA statement or grant deed usually names it. If you're not sure, send the address and Noah will confirm it with the comparable sales.",
+          a: "Your HOA statement or grant deed usually names it. If you're not sure, send the address and I'll confirm it with the comparable sales.",
         },
         {
           q: "Should I update my Oaks North home before selling?",
@@ -581,7 +581,7 @@ export const communities: Community[] = [
         },
         {
           q: "Can you sell my Oaks North home for 1%?",
-          a: "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want Noah to run the prep, vendors and move.",
+          a: "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want me to run the prep, vendors and move.",
         },
       ],
     },
@@ -651,13 +651,13 @@ export const communities: Community[] = [
         },
         {
           "h": "Selling for a parent or a trust",
-          "p": "Many Seven Oaks sales are handled by adult children or trustees. Noah can manage the clean-out, vendors, access and updates when family lives out of the area."
+          "p": "Many Seven Oaks sales are handled by adult children or trustees. I can manage the clean-out, vendors, access and updates when family lives out of the area."
         }
       ],
       "faq": [
         {
           "q": "What is my Seven Oaks home worth?",
-          "a": "It depends on whether it is single-family or Haciendas, its size, garage and condition. Send your address and Noah will reply with recent Seven Oaks sales and a price range."
+          "a": "It depends on whether it is single-family or Haciendas, its size, garage and condition. Send your address and I'll reply with recent Seven Oaks sales and a price range."
         },
         {
           "q": "What's the difference between Seven Oaks and Oaks North?",
@@ -669,7 +669,7 @@ export const communities: Community[] = [
         },
         {
           "q": "Can you sell my Seven Oaks home for 1%?",
-          "a": "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want Noah to run the prep, vendors and move."
+          "a": "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want me to run the prep, vendors and move."
         }
       ]
     }
@@ -739,17 +739,17 @@ export const communities: Community[] = [
         },
         {
           "h": "Selling for a parent or a trust",
-          "p": "Many Auberge sales are handled by adult children or trustees. Noah can manage the clean-out, vendors, access and updates when family lives out of the area."
+          "p": "Many Auberge sales are handled by adult children or trustees. I can manage the clean-out, vendors, access and updates when family lives out of the area."
         }
       ],
       "faq": [
         {
           "q": "What is my Auberge home worth?",
-          "a": "It depends on your collection, floor plan, lot and upgrades. Send your address and Noah will reply with recent Auberge sales that match your home and a price range."
+          "a": "It depends on your collection, floor plan, lot and upgrades. Send your address and I'll reply with recent Auberge sales that match your home and a price range."
         },
         {
           "q": "Do buyers ask about Mello-Roos?",
-          "a": "Yes. Many newer San Diego communities carry special taxes. Noah gathers the details from your tax bill so buyers see the full cost up front."
+          "a": "Yes. Many newer San Diego communities carry special taxes. I gather the details from your tax bill so buyers see the full cost up front."
         },
         {
           "q": "Should I make changes before selling a newer home?",
@@ -757,7 +757,7 @@ export const communities: Community[] = [
         },
         {
           "q": "Can you sell my Auberge at Del Sur home for 1%?",
-          "a": "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want Noah to run the prep, vendors and move."
+          "a": "Yes. The 1% Market-Ready plan is a full MLS listing where you handle the prep. Managed plans are available if you want me to run the prep, vendors and move."
         }
       ]
     }

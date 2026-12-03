@@ -19,19 +19,19 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "Is the 1% listing really full service?",
-    a: "Yes. The 1% Market-Ready plan includes pricing, professional photos, MLS exposure, negotiation, disclosures and escrow through closing. You handle the prep and vendors. If you want Noah to run those too, the Managed plans cover it.",
+    a: "Yes. The 1% Market-Ready plan includes pricing, professional photos, MLS exposure, negotiation, disclosures and escrow through closing. You handle the prep and vendors. If you want me to run those too, the Managed plans cover it.",
   },
   {
     q: "Do I need probate to sell a house in a trust?",
-    a: "Usually not. A home properly held in a living trust can typically be sold by the successor trustee without going to court. Homes outside a trust often go through probate first. Your attorney confirms which applies, and Noah coordinates the sale around it.",
+    a: "Usually not. A home properly held in a living trust can typically be sold by the successor trustee without going to court. Homes outside a trust often go through probate first. Your attorney confirms which applies, and I coordinate the sale around it.",
   },
   {
     q: "Can you sell a parent's home in a 55+ community?",
-    a: "Yes. That's a large part of Noah's work: age-restriction rules, HOA documents, buyer qualification and, when family lives out of the area, managing access, vendors and the move.",
+    a: "Yes. That's a large part of my work: age-restriction rules, HOA documents, buyer qualification and, when family lives out of the area, managing access, vendors and the move.",
   },
   {
     q: "Do you work with attorneys, CPAs and fiduciaries?",
-    a: "Yes. Noah coordinates with your estate attorney, CPA or professional fiduciary so the sale matches your authority and timeline. You stay the decision-maker.",
+    a: "Yes. I coordinate with your estate attorney, CPA or professional fiduciary so the sale matches your authority and timeline. You stay the decision-maker.",
   },
 ];
 
@@ -139,7 +139,7 @@ export default function HomePage() {
               <div>
                 Noah Windham · CA DRE #02227646 · Black Label Realty · CA DRE #02254507
               </div>
-              <div>Serving San Diego County, with a focus on North County.</div>
+              <div>Serving all of San Diego County.</div>
             </div>
           </div>
 
@@ -213,8 +213,8 @@ export default function HomePage() {
             </div>
             <h2 className="mt-3 brand-serif text-3xl">Pay for the Help You Actually Need.</h2>
             <p className="mt-3 text-neutral-600">
-              Every plan is a full MLS listing with Noah representing you. The difference
-              is how much of the work he takes off your plate.
+              Every plan is a full MLS listing with me representing you. The difference
+              is how much of the work I take off your plate.
             </p>
           </div>
 
@@ -496,12 +496,12 @@ export default function HomePage() {
             </div>
 
             <h2 className="mt-3 brand-serif text-3xl">
-              San Diego County, With a Focus on North County.
+              All of San Diego County.
             </h2>
 
             <p className="mt-3 text-neutral-600 max-w-prose">
-              Oceanside, Carlsbad, Vista, San Marcos, Escondido, Rancho Bernardo and the
-              rest of San Diego County. Selling elsewhere in California? I can connect you
+              From Oceanside and Carlsbad to Escondido, the City of San Diego, La Mesa
+              and Chula Vista. Selling elsewhere in California? I can connect you
               with a trusted local agent.
             </p>
 
@@ -556,7 +556,7 @@ export default function HomePage() {
 
           <div className="card p-7">
             <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">
-              Why sellers call Noah
+              Why sellers call me
             </div>
             <p className="mt-4 text-neutral-700">
               Most of my clients are selling a home that carries a lot of history: a
@@ -595,7 +595,7 @@ export default function HomePage() {
               </a>
             </div>
             <div className="mt-4 text-xs text-neutral-300">
-              Direct reply from Noah. No automated drip.
+              Direct reply from me. No automated drip.
             </div>
           </div>
         </div>

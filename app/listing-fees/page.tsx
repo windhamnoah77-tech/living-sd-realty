@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "Is a 1% listing a discount or limited-service listing?",
-    a: "No. The 1% Market-Ready plan is a full MLS listing with Noah representing you: pricing, photos, marketing, negotiation, disclosures and escrow. What it leaves to you is the hands-on prep: cleanout, repairs, vendors and showing access.",
+    a: "No. The 1% Market-Ready plan is a full MLS listing with me representing you: pricing, photos, marketing, negotiation, disclosures and escrow. What it leaves to you is the hands-on prep: cleanout, repairs, vendors and showing access.",
   },
   {
     q: "Does the listing fee include the buyer's agent?",
@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: "Can I switch plans after we list?",
-    a: "Yes, if the work changes. If you start with Market-Ready and later want Noah to run vendors or showings, you can move to a Managed plan in writing.",
+    a: "Yes, if the work changes. If you start with Market-Ready and later want me to run vendors or showings, you can move to a Managed plan in writing.",
   },
   {
     q: "Which plan fits a trust or estate sale?",
@@ -57,7 +57,7 @@ export default function ListingFeesPage() {
           </h1>
           <p className="mt-4 text-neutral-600">
             Selling a home shouldn&apos;t cost more than it has to. Every plan is a full MLS
-            listing with Noah representing you. You choose how much of the work he takes
+            listing with me representing you. You choose how much of the work I take
             on, and you only pay for that.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">

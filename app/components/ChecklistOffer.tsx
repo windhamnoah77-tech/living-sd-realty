@@ -38,7 +38,7 @@ export default function ChecklistOffer({
             Download: {chosen.title}
           </a>
           <div className="mt-4 text-xs text-neutral-500">
-            Questions as you work through it? Call or text Noah at{" "}
+            Questions as you work through it? Call or text me at{" "}
             <a className="underline" href="tel:+17073056499">(707) 305-6499</a>.
           </div>
         </div>
@@ -120,7 +120,7 @@ export default function ChecklistOffer({
           </button>
 
           <div className="text-xs text-neutral-500">
-            Noah may follow up once by email. No automated drip, and your email is never shared.
+            I may follow up once by email. No automated drip, and your email is never shared.
           </div>
         </form>
       )}

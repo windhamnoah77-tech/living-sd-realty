@@ -89,7 +89,7 @@ export default function SanDiegoAreas() {
 
             <div className="mt-6">
               <Link className="underline text-sm" href="/contact">
-                Contact Noah →
+                Contact Me →
               </Link>
             </div>
           </div>

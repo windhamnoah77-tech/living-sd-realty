@@ -51,7 +51,7 @@ export default function BayAreaPage() {
             </p>
             <div className="mt-5">
               <Link className="underline text-sm" href="/contact">
-                Contact Noah →
+                Contact Me →
               </Link>
             </div>
           </div>
