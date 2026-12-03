@@ -20,6 +20,13 @@ export const checklists = [
     blurb: "Who can sign, paying for care, taxes, the clean-out and selling from out of the area.",
     file: "/checklists/selling-a-parents-home-checklist.pdf",
   },
+  {
+    id: "divorce",
+    title: "Selling a House During a Divorce: The Checklist",
+    short: "Divorcing owners",
+    blurb: "Consent and court orders, one neutral value, buyout vs sale, written ground rules and splitting proceeds.",
+    file: "/checklists/selling-a-house-during-divorce-checklist.pdf",
+  },
 ] as const;
 
 export type ChecklistId = (typeof checklists)[number]["id"];

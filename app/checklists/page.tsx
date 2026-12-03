@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 import ChecklistOffer from "../components/ChecklistOffer";
 import { checklists } from "../lib/checklists";
 
-const title = "Free Home Sale Checklists for Trustees, 55+ Sellers and Families";
+const title = "Free Home Sale Checklists for Trustees, 55+ Sellers, Families and Divorcing Owners";
 const description =
-  "Free printable checklists for San Diego sellers: trust and probate sales, selling in a 55+ community, and selling a parent's home. Steps in order, with sources.";
+  "Free printable checklists for San Diego sellers: trust and probate sales, 55+ communities, a parent's home and divorce sales. Steps in order, with sources.";
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | Living San Diego Realty` },
@@ -25,13 +25,13 @@ export default function ChecklistsPage() {
             The steps in order, in a checklist you can print.
           </h1>
           <p className="mt-4 text-neutral-600 max-w-prose">
-            Selling a home for a trust, in a 55+ community or for a parent comes with steps most
+            Selling a home for a trust, in a 55+ community, for a parent or during a divorce comes with steps most
             people have never done before. Each checklist walks through them in order and lists
             the sources behind the legal and tax points, so you can check them with your attorney
             and CPA.
           </p>
 
-          <div className="mt-10 grid md:grid-cols-3 gap-6">
+          <div className="mt-10 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {checklists.map((c) => (
               <div key={c.id} className="card p-6">
                 <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">{c.short}</div>
