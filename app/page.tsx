@@ -259,33 +259,48 @@ export default function HomePage() {
         <div className="container">
           <div className="card p-8 md:p-10">
             <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">
-              Trust & estate sales
+              Trust, Probate, 55+ &amp; Divorce Home Sales · San Diego County
             </div>
 
             <div className="mt-3 grid md:grid-cols-2 gap-8 items-start">
               <div>
                 <h2 className="brand-serif text-3xl">Clarity, Not Chaos.</h2>
                 <p className="mt-3 text-neutral-600 max-w-prose">
-                  Selling a home in a trust or estate comes with extra steps: confirming
-                  authority, notifying beneficiaries, disclosures on a home you may never
-                  have lived in. I keep the process organized so the sale holds up later.
+                  Selling a San Diego home in a trust or probate, in a 55+ community, for an
+                  aging parent or during a divorce comes with steps a typical sale doesn&apos;t:
+                  confirming who can sign, court and HOA paperwork, disclosures on a home you may
+                  never have lived in, and several people who all need the same answers.
+                </p>
+                <p className="mt-3 text-neutral-600 max-w-prose">
+                  These are the sales I focus on. I build one clear plan, price the home from
+                  recent comparable sales, and keep every step documented so the sale closes on
+                  schedule and holds up later, whether you&apos;re a trustee, an executor, an heir,
+                  a 55+ homeowner or a co-owner.
                 </p>
 
-                <div className="mt-5 flex flex-wrap gap-4 text-sm">
-                  <Link className="underline" href="/insights/how-to-sell-a-house-in-a-trust-san-diego">
-                    How to Sell a House in a Trust
-                  </Link>
+                <div className="mt-5 flex flex-wrap gap-x-4 gap-y-2 text-sm">
                   <Link className="underline" href="/trust-estate">
-                    Trust & Estate Services
+                    Trust &amp; Probate Sales
+                  </Link>
+                  <Link className="underline" href="/55-plus-communities">
+                    55+ Community Sales
+                  </Link>
+                  <Link className="underline" href="/checklists">
+                    Free Seller Checklists
+                  </Link>
+                  <Link className="underline" href="/listing-fees">
+                    Listing Fees From 1%
                   </Link>
                 </div>
               </div>
 
               <ul className="space-y-3 text-sm text-neutral-700">
-                <li>Representation for trustees, executors and families</li>
-                <li>Coordination with attorneys and CPAs (you stay in control)</li>
-                <li>Pricing backed by recent comparable sales</li>
-                <li>Disclosures, timelines and terms handled carefully, start to close</li>
+                <li>One agent for trust, probate, 55+, family and divorce home sales</li>
+                <li>Coordination with your attorney, CPA, fiduciary and HOA (you stay in control)</li>
+                <li>Pricing backed by recent comparable sales in your neighborhood or community</li>
+                <li>The same written updates for every trustee, heir, family member or co-owner</li>
+                <li>Disclosures, timelines and terms handled carefully, from listing to close</li>
+                <li>Full-service listings starting at 1%</li>
               </ul>
             </div>
 
@@ -298,15 +313,15 @@ export default function HomePage() {
                 <div className="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Trustees, executors and probate</div>
                 <ol className="mt-4 space-y-3 text-sm text-neutral-700">
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">1</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">1</span>
                       <span>Confirm who can sign and gather the trust or court papers.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">2</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">2</span>
                       <span>Price from recent comparable sales and plan any prep.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">3</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">3</span>
                       <span>List, negotiate and close, coordinating with your attorney and CPA.</span>
                     </li>
                 </ol>
@@ -324,15 +339,15 @@ export default function HomePage() {
                 <div className="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Ocean Hills, Oceana, Oaks North and more</div>
                 <ol className="mt-4 space-y-3 text-sm text-neutral-700">
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">1</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">1</span>
                       <span>Price by floor plan and lot, using sales in your community.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">2</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">2</span>
                       <span>Order the HOA resale documents early and plan gated showings.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">3</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">3</span>
                       <span>Market to the buyers shopping that community and close on schedule.</span>
                     </li>
                 </ol>
@@ -350,15 +365,15 @@ export default function HomePage() {
                 <div className="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Families, including from out of the area</div>
                 <ol className="mt-4 space-y-3 text-sm text-neutral-700">
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">1</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">1</span>
                       <span>One call to map the plan: who signs, timing and the move.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">2</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">2</span>
                       <span>I line up cleanout, repairs and vendors, and handle access.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">3</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">3</span>
                       <span>List and sell, with written updates to everyone who needs them.</span>
                     </li>
                 </ol>
@@ -376,15 +391,15 @@ export default function HomePage() {
                 <div className="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Owners selling during or after a divorce</div>
                 <ol className="mt-4 space-y-3 text-sm text-neutral-700">
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">1</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">1</span>
                       <span>Agree on value from a neutral market analysis both of you see.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">2</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">2</span>
                       <span>Set ground rules in writing: price, reductions and offers.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">3</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">3</span>
                       <span>Equal, written updates to both owners from listing to close.</span>
                     </li>
                 </ol>
