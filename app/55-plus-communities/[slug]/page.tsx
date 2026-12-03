@@ -83,7 +83,7 @@ export default async function CommunityPage({ params }: { params: Promise<Params
                 href="/listing-fees"
                 className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
               >
-                Listings starting at 1%
+                Listings Starting at 1%
               </Link>
             </div>
           </div>
@@ -154,7 +154,7 @@ export default async function CommunityPage({ params }: { params: Promise<Params
                 href="/contact"
                 className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
-                Get my home&apos;s value
+                Get My Home&apos;s Value
               </Link>
               <a
                 href={`tel:${site.phoneTel}`}

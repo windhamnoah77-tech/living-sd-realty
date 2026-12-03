@@ -34,7 +34,7 @@ export default function ProceedsCalculator() {
   return (
     <div className="card p-8 md:p-10">
       <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">Proceeds estimate</div>
-      <h2 className="mt-3 brand-serif text-3xl">What would you walk away with?</h2>
+      <h2 className="mt-3 brand-serif text-3xl">What Would You Walk Away With?</h2>
       <p className="mt-2 text-sm text-neutral-600 max-w-prose">
         A rough estimate to start the conversation. Your real numbers depend on the
         sale price, your loan payoff and the terms you accept.
@@ -128,7 +128,7 @@ export default function ProceedsCalculator() {
             href="/contact"
             className="mt-7 inline-flex w-full justify-center rounded-2xl border border-white bg-white px-5 py-3 text-black hover:bg-neutral-900 hover:text-white transition"
           >
-            Get my real numbers
+            Get My Real Numbers
           </Link>
           <p className="mt-3 text-xs text-neutral-400">
             Estimate only. Not a guarantee of sale price or proceeds.

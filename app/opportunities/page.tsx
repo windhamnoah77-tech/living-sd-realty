@@ -51,7 +51,7 @@ const PRIMARY_CTA_LABEL = "Request access / talk numbers";
 
 const opportunities: Opportunity[] = [
   {
-    title: "Value-add SFR (coastal adj.)",
+    title: "Value-Add SFR (Coastal Adj.)",
     market: "San Diego",
     asset: "Single-family · light rehab",
     thesis:
@@ -60,7 +60,7 @@ const opportunities: Opportunity[] = [
     status: "By request",
   },
   {
-    title: "Probate / trust-admin sale (as-is)",
+    title: "Probate / Trust-Admin Sale (As-Is)",
     market: "San Diego",
     asset: "Single-family · deferred maintenance",
     thesis:
@@ -69,7 +69,7 @@ const opportunities: Opportunity[] = [
     status: "Quietly marketing",
   },
   {
-    title: "Small multifamily (cash-flow first)",
+    title: "Small Multifamily (Cash-Flow First)",
     market: "North LA (by request)",
     asset: "2–6 units · stabilized",
     thesis:
@@ -81,7 +81,7 @@ const opportunities: Opportunity[] = [
 
 const caseStudies: CaseStudy[] = [
   {
-    title: "Multiple heirs, deferred maintenance, clean close",
+    title: "Multiple Heirs, Deferred Maintenance, Clean Close",
     lane: "Trust / Estate",
     situation:
       "Trustee needed a defensible price, a clean disclosure posture, and a file that could survive beneficiary questions.",
@@ -96,7 +96,7 @@ const caseStudies: CaseStudy[] = [
     ],
   },
   {
-    title: "Quiet off-market acquisition, numbers first",
+    title: "Quiet Off-Market Acquisition, Numbers First",
     lane: "Investor",
     situation:
       "Buyer needed speed and certainty without retail noise or endless back-and-forth.",
@@ -111,7 +111,7 @@ const caseStudies: CaseStudy[] = [
     ],
   },
   {
-    title: "Trust sale: pricing rationale built for scrutiny",
+    title: "Trust Sale: Pricing Rationale Built for Scrutiny",
     lane: "Trust / Estate",
     situation:
       "Trustee needed an evidence-based pricing story and disciplined marketing. No guessing.",
@@ -126,7 +126,7 @@ const caseStudies: CaseStudy[] = [
     ],
   },
   {
-    title: "Investor disposition: disciplined launch, tight terms",
+    title: "Investor Disposition: Disciplined Launch, Tight Terms",
     lane: "Investor",
     situation:
       "Seller wanted a clean exit with tight timelines and minimal deal risk.",
@@ -137,7 +137,7 @@ const caseStudies: CaseStudy[] = [
     metrics: [
       { label: "Contingencies", value: "Tight" },
       { label: "Timeline", value: "Defined" },
-      { label: "Deal risk", value: "Reduced" },
+      { label: "Deal Risk", value: "Reduced" },
     ],
   },
 ];
@@ -165,7 +165,7 @@ export default function OpportunitiesPage() {
           <span className="pill">Opportunities · Case Studies · California</span>
 
           <h1 className="mt-5 text-4xl md:text-5xl leading-tight brand-serif">
-            Curated opportunities and fiduciary-grade case studies.
+            Curated Opportunities and Fiduciary-Grade Case Studies.
           </h1>
 
           <p className="mt-4 text-neutral-600 max-w-prose">
@@ -185,13 +185,13 @@ export default function OpportunitiesPage() {
               href="/investors"
               className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
             >
-              Investor criteria
+              Investor Criteria
             </Link>
             <Link
               href="/trust-estate"
               className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
             >
-              Trust &amp; estate lane
+              Trust &amp; Estate Lane
             </Link>
           </div>
 
@@ -206,7 +206,7 @@ export default function OpportunitiesPage() {
         <div className="container">
           <div className="flex items-end justify-between gap-4">
             <div>
-              <h2 className="brand-serif text-3xl">Current opportunities</h2>
+              <h2 className="brand-serif text-3xl">Current Opportunities</h2>
               <p className="mt-2 text-neutral-600 max-w-prose">
                 A small set of deals I’m actively tracking or quietly marketing. If you’re
                 a trustee/executor or a serious investor, request access.
@@ -246,10 +246,10 @@ export default function OpportunitiesPage() {
 
                 <div className="mt-6 flex gap-4 text-sm">
                   <Link className="underline" href={PRIMARY_CTA_HREF}>
-                    Request details
+                    Request Details
                   </Link>
                   <Link className="underline" href="/process">
-                    See process
+                    See Process
                   </Link>
                 </div>
               </div>
@@ -268,7 +268,7 @@ export default function OpportunitiesPage() {
         <div className="container">
           <div className="flex items-end justify-between gap-4">
             <div>
-              <h2 className="brand-serif text-3xl">Execution case studies</h2>
+              <h2 className="brand-serif text-3xl">Execution Case Studies</h2>
               <p className="mt-2 text-neutral-600 max-w-prose">
                 Written for trustees, executors, and investors who care about process, risk,
                 and the quality of the file, not just the headline price.
@@ -276,7 +276,7 @@ export default function OpportunitiesPage() {
             </div>
 
             <Link href="/insights" className="hidden md:inline-flex pill">
-              Read insights
+              Read Insights
             </Link>
           </div>
 
@@ -318,10 +318,10 @@ export default function OpportunitiesPage() {
 
                 <div className="mt-6 flex gap-4 text-sm">
                   <Link className="underline" href={PRIMARY_CTA_HREF}>
-                    Talk through your situation
+                    Talk Through Your Situation
                   </Link>
                   <Link className="underline" href="/trust-estate">
-                    Trust &amp; estate lane
+                    Trust &amp; Estate Lane
                   </Link>
                 </div>
               </div>
@@ -338,7 +338,7 @@ export default function OpportunitiesPage() {
               What you get
             </div>
             <h2 className="mt-3 brand-serif text-3xl">
-              Clarity, discipline, and a clean file.
+              Clarity, Discipline, and a Clean File.
             </h2>
             <p className="mt-3 text-neutral-600 max-w-prose">
               If you’re signing as a trustee or executor, you’re managing risk, not just
@@ -358,7 +358,7 @@ export default function OpportunitiesPage() {
               Start here
             </div>
             <h2 className="mt-3 brand-serif text-3xl">
-              Want me to review a property or a trust sale situation?
+              Want Me to Review a Property or a Trust Sale Situation?
             </h2>
             <p className="mt-3 text-neutral-200">
               One short call. Clear next steps. If it’s a fit, we move with discipline.
@@ -369,13 +369,13 @@ export default function OpportunitiesPage() {
                 href={PRIMARY_CTA_HREF}
                 className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
-                Schedule an intro call
+                Schedule an Intro Call
               </Link>
               <Link
                 href="/process"
                 className="px-5 py-3 rounded-2xl border border-white/40 text-white hover:border-white transition"
               >
-                View the process
+                View the Process
               </Link>
             </div>
 

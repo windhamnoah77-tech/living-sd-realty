@@ -68,7 +68,7 @@ export default async function InsightsIndex({
           <span className="pill">Insights · Trust & Estate · Investors · San Diego</span>
 
           <h1 className="mt-5 text-4xl md:text-5xl leading-tight brand-serif">
-            Practical guidance for trustees, executors, and serious investors.
+            Practical Guidance for Trustees, Executors, and Serious Investors.
           </h1>
 
           <p className="mt-4 text-neutral-600 max-w-prose">
@@ -108,21 +108,21 @@ export default async function InsightsIndex({
               href="/trust-estate"
               className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
             >
-              Trust &amp; estate lane
+              Trust &amp; Estate Lane
             </Link>
 
             <Link
               href="/investors"
               className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
             >
-              Investor lane
+              Investor Lane
             </Link>
 
             <Link
               href="/contact"
               className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
             >
-              Schedule an intro call
+              Schedule an Intro Call
             </Link>
           </div>
         </div>
@@ -137,7 +137,7 @@ export default async function InsightsIndex({
         <div className="container">
           <div className="flex items-end justify-between gap-4">
             <div>
-              <h2 className="brand-serif text-3xl">Start here</h2>
+              <h2 className="brand-serif text-3xl">Start Here</h2>
               <p className="mt-2 text-neutral-600 max-w-prose">
                 Pillar guides written to answer the real questions trustees, executors,
                 and investors ask before committing to a plan.
@@ -172,10 +172,10 @@ export default async function InsightsIndex({
 
                 <div className="mt-6 flex gap-4 text-sm">
                   <Link className="underline" href={`/insights/${p.slug}`}>
-                    Read guide
+                    Read Guide
                   </Link>
                   <Link className="underline" href="/contact">
-                    Talk through your situation
+                    Talk Through Your Situation
                   </Link>
                 </div>
 
@@ -201,10 +201,10 @@ export default async function InsightsIndex({
             </p>
             <div className="mt-6 flex flex-wrap gap-4 text-sm">
               <Link className="underline" href="/contact">
-                Talk through your situation
+                Talk Through Your Situation
               </Link>
               <Link className="underline" href="/listing-fees">
-                See listing fees
+                See Listing Fees
               </Link>
               <a className="underline" href="tel:+17073056499">
                 Call (707) 305-6499

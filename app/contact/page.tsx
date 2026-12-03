@@ -65,7 +65,7 @@ export default function ContactPage() {
               Contact
             </div>
             <h1 className="mt-3 brand-serif text-4xl leading-tight">
-              Quick, clean, and confidential.
+              Quick, Clean, and Confidential.
             </h1>
             <p className="mt-4 text-neutral-700 max-w-prose">
               If you’re a trustee/executor, you’re making a fiduciary decision.
@@ -143,7 +143,7 @@ export default function ContactPage() {
             <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">
               Send details
             </div>
-            <h2 className="mt-3 brand-serif text-2xl">Tell me what matters.</h2>
+            <h2 className="mt-3 brand-serif text-2xl">Tell Me What Matters.</h2>
             <p className="mt-2 text-sm text-neutral-600">
               Bullet points are perfect. Facts over stories.
             </p>

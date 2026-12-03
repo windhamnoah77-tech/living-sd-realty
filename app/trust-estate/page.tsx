@@ -24,27 +24,27 @@ export const metadata: Metadata = {
 const steps = [
   {
     k: "01",
-    title: "Short clarity call",
+    title: "Short Clarity Call",
     body: "We identify the decision-makers, the property condition, timing constraints, and what “clean” looks like for your trust file.",
   },
   {
     k: "02",
-    title: "Defensible pricing + plan",
+    title: "Defensible Pricing + Plan",
     body: "Comps, market dynamics, risk framing, and a clear launch strategy. Not vibes. Not guessing.",
   },
   {
     k: "03",
-    title: "Prep + disclosures (disciplined)",
+    title: "Prep + Disclosures (Disciplined)",
     body: "We tighten the paper trail: disclosures, timelines, access plan, vendor coordination, and the marketing package.",
   },
   {
     k: "04",
-    title: "Launch + controlled marketing",
+    title: "Launch + Controlled Marketing",
     body: "Professional media + copy that presents the asset like an asset. No circus.",
   },
   {
     k: "05",
-    title: "Offer strategy + clean close",
+    title: "Offer Strategy + Clean Close",
     body: "Offer terms structured to protect the estate: timelines, contingencies, file discipline, and close coordination.",
   },
 ];
@@ -102,8 +102,8 @@ export default function TrustEstatePage() {
             <span className="pill">Trust & Estate · Trustees · Executors</span>
 
             <h1 className="mt-5 text-4xl md:text-5xl leading-tight brand-serif">
-              Trust &amp; estate real estate in San Diego: built for fiduciary-level
-              decisions.
+              Trust &amp; Estate Real Estate in San Diego: Built for Fiduciary-Level
+              Decisions.
             </h1>
 
             <p className="mt-4 text-neutral-600 max-w-prose">
@@ -117,13 +117,13 @@ export default function TrustEstatePage() {
                 href="/contact"
                 className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
-                Request a pricing consult
+                Request a Pricing Consult
               </Link>
               <Link
                 href="/process"
                 className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
               >
-                See the process
+                See the Process
               </Link>
             </div>
 
@@ -141,7 +141,7 @@ export default function TrustEstatePage() {
             </div>
 
             <div className="mt-3 brand-serif text-2xl">
-              A clean rationale, clean terms, and a clean paper trail.
+              A Clean Rationale, Clean Terms, and a Clean Paper Trail.
             </div>
 
             <p className="mt-3 text-sm text-neutral-200">
@@ -168,7 +168,7 @@ export default function TrustEstatePage() {
       <section className="page-section pt-0">
         <div className="container grid md:grid-cols-3 gap-6">
           <div className="card p-6">
-            <div className="brand-serif text-lg">Defensible pricing.</div>
+            <div className="brand-serif text-lg">Defensible Pricing.</div>
             <p className="mt-2 text-sm text-neutral-600">
               Comps + market dynamics + risk framing: built for scrutiny, not
               salesy optimism.
@@ -176,7 +176,7 @@ export default function TrustEstatePage() {
           </div>
 
           <div className="card p-6">
-            <div className="brand-serif text-lg">Disciplined marketing.</div>
+            <div className="brand-serif text-lg">Disciplined Marketing.</div>
             <p className="mt-2 text-sm text-neutral-600">
               Editorial-grade presentation that attracts real buyers without
               turning the sale into a circus.
@@ -184,7 +184,7 @@ export default function TrustEstatePage() {
           </div>
 
           <div className="card p-6">
-            <div className="brand-serif text-lg">Clean execution.</div>
+            <div className="brand-serif text-lg">Clean Execution.</div>
             <p className="mt-2 text-sm text-neutral-600">
               Tight timelines, clean disclosures, and file discipline for trustees,
               executors, attorneys, and CPAs.
@@ -203,7 +203,7 @@ export default function TrustEstatePage() {
 
             <div className="mt-4 grid md:grid-cols-2 gap-8 items-start">
               <div>
-                <h2 className="brand-serif text-3xl">If you’re signing as the fiduciary.</h2>
+                <h2 className="brand-serif text-3xl">If You’re Signing as the Fiduciary.</h2>
                 <p className="mt-3 text-neutral-600 max-w-prose">
                   Trustees and executors carry responsibility. The work needs to be
                   organized, defensible, and calm, even when the situation isn’t.
@@ -211,10 +211,10 @@ export default function TrustEstatePage() {
 
                 <div className="mt-5 flex gap-4 text-sm">
                   <Link className="underline" href="/contact">
-                    Talk through your situation
+                    Talk Through Your Situation
                   </Link>
                   <Link className="underline" href="/service-areas">
-                    Service areas
+                    Service Areas
                   </Link>
                 </div>
               </div>
@@ -241,13 +241,13 @@ export default function TrustEstatePage() {
         <div className="container">
           <div className="flex items-end justify-between gap-4">
             <div>
-              <h2 className="brand-serif text-3xl">The trust sale process.</h2>
+              <h2 className="brand-serif text-3xl">The Trust Sale Process.</h2>
               <p className="mt-2 text-neutral-600 max-w-prose">
                 A simple structure that keeps the file clean and the decision defensible.
               </p>
             </div>
             <Link href="/process" className="hidden md:inline-flex pill">
-              Full process page
+              Full Process Page
             </Link>
           </div>
 
@@ -272,7 +272,7 @@ export default function TrustEstatePage() {
             <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">
               FAQ
             </div>
-            <h2 className="mt-3 brand-serif text-3xl">Answers trustees actually ask.</h2>
+            <h2 className="mt-3 brand-serif text-3xl">Answers Trustees Actually Ask.</h2>
 
             <div className="mt-6 space-y-3">
               {faqs.map((f) => (
@@ -317,7 +317,7 @@ export default function TrustEstatePage() {
               Start with a clean plan
             </div>
             <h2 className="mt-3 brand-serif text-3xl">
-              If you’re the trustee or executor, let’s make this simple.
+              If You’re the Trustee or Executor, Let’s Make This Simple.
             </h2>
             <p className="mt-3 text-neutral-200">
               One short call. Clear valuation logic. A disciplined timeline. A clean file.
@@ -327,13 +327,13 @@ export default function TrustEstatePage() {
                 href="/contact"
                 className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
-                Schedule an intro call
+                Schedule an Intro Call
               </Link>
               <Link
                 href="/opportunities"
                 className="px-5 py-3 rounded-2xl border border-white/40 text-white hover:border-white transition"
               >
-                View opportunities
+                View Opportunities
               </Link>
             </div>
           </div>

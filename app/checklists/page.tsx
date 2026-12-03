@@ -22,7 +22,7 @@ export default function ChecklistsPage() {
         <div className="container">
           <span className="pill">Free checklists · San Diego County</span>
           <h1 className="mt-6 brand-serif text-4xl md:text-5xl max-w-3xl">
-            The steps in order, in a checklist you can print.
+            The Steps in Order, in a Checklist You Can Print.
           </h1>
           <p className="mt-4 text-neutral-600 max-w-prose">
             Selling a home for a trust, in a 55+ community, for a parent or during a divorce comes with steps most

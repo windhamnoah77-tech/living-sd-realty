@@ -67,7 +67,7 @@ export default function Nav() {
               href="/contact"
               className="hidden xl:inline-flex rounded-2xl border border-gold bg-gold px-5 py-3 text-sm text-black transition hover:bg-gold-dark hover:border-gold-dark whitespace-nowrap"
             >
-              Get my home&apos;s value
+              Get My Home&apos;s Value
             </Link>
 
             {/* Hamburger shows on <xl */}
@@ -105,7 +105,7 @@ export default function Nav() {
               href="/contact"
               className="mt-2 inline-flex justify-center rounded-2xl border border-gold bg-gold px-5 py-3 text-sm text-black"
             >
-              Get my home&apos;s value
+              Get My Home&apos;s Value
             </Link>
           </div>
         </div>

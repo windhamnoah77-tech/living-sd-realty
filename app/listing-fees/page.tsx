@@ -53,7 +53,7 @@ export default function ListingFeesPage() {
         <div className="container max-w-3xl">
           <span className="pill">Listing options · San Diego County</span>
           <h1 className="mt-5 text-4xl md:text-5xl leading-tight brand-serif">
-            Full-service listings starting at 1%.
+            Full-Service Listings Starting at 1%.
           </h1>
           <p className="mt-4 text-neutral-600">
             Selling a home shouldn&apos;t cost more than it has to. Every plan is a full MLS
@@ -65,13 +65,13 @@ export default function ListingFeesPage() {
               href="/contact"
               className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
             >
-              Get my home&apos;s value
+              Get My Home&apos;s Value
             </Link>
             <a
               href="#calculator"
               className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
             >
-              Estimate my proceeds
+              Estimate My Proceeds
             </a>
           </div>
         </div>
@@ -122,7 +122,7 @@ export default function ListingFeesPage() {
         <div className="container">
           <div className="card p-8 md:p-10">
             <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">Questions</div>
-            <h2 className="mt-3 brand-serif text-3xl">Listing fee FAQs</h2>
+            <h2 className="mt-3 brand-serif text-3xl">Listing Fee FAQs</h2>
             <div className="mt-6 grid md:grid-cols-2 gap-6">
               {faqs.map((f) => (
                 <div key={f.q} className="card p-6">
@@ -133,10 +133,10 @@ export default function ListingFeesPage() {
             </div>
             <div className="mt-6 flex flex-wrap gap-4 text-sm">
               <Link className="underline" href="/insights/how-to-sell-a-house-in-a-trust-san-diego">
-                Selling a house in a trust
+                Selling a House in a Trust
               </Link>
               <Link className="underline" href="/55-plus-communities">
-                Selling in a 55+ community
+                Selling in a 55+ Community
               </Link>
               <a className="underline" href={`tel:${site.phoneTel}`}>
                 Call {site.phoneDisplay}

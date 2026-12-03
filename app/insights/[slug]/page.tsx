@@ -166,7 +166,7 @@ export default async function InsightPage({
                   href="/contact"
                   className="inline-flex px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
                 >
-                  Talk through your situation
+                  Talk Through Your Situation
                 </Link>
               </div>
             </div>
@@ -196,7 +196,7 @@ export default async function InsightPage({
                   FAQ
                 </div>
 
-                <h2 className="mt-3 brand-serif text-2xl">Common questions</h2>
+                <h2 className="mt-3 brand-serif text-2xl">Common Questions</h2>
 
                 <div className="mt-5 space-y-4">
                   {post.faq.map((f) => (
@@ -219,7 +219,7 @@ export default async function InsightPage({
               </div>
 
               <h2 className="mt-3 brand-serif text-3xl">
-                What would your home sell for?
+                What Would Your Home Sell For?
               </h2>
 
               <p className="mt-3 text-neutral-200">
@@ -232,21 +232,21 @@ export default async function InsightPage({
                   href="/contact"
                   className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
                 >
-                  Get my home&apos;s value
+                  Get My Home&apos;s Value
                 </Link>
 
                 <Link
                   href="/listing-fees"
                   className="px-5 py-3 rounded-2xl border border-white/40 text-white hover:border-white transition"
                 >
-                  See listing options
+                  See Listing Options
                 </Link>
 
                 <Link
                   href="/insights"
                   className="px-5 py-3 rounded-2xl border border-white/40 text-white hover:border-white transition"
                 >
-                  All seller guides
+                  All Seller Guides
                 </Link>
               </div>
             </section>

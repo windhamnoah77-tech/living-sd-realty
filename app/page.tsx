@@ -99,7 +99,7 @@ export default function HomePage() {
             <span className="pill">Trust & Estate · 55+ Communities · San Diego County</span>
 
             <h1 className="mt-5 text-4xl md:text-5xl leading-tight brand-serif">
-              Selling a San Diego home in a trust, estate, or 55+ community? I handle all of it.
+              Selling a San Diego Home in a Trust, Estate, or 55+ Community? I Handle All of It.
             </h1>
 
             <p className="mt-4 text-lg text-neutral-900">
@@ -117,14 +117,14 @@ export default function HomePage() {
                 href="/contact"
                 className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
-                Get my home&apos;s value
+                Get My Home&apos;s Value
               </Link>
 
               <Link
                 href="/listing-fees"
                 className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
               >
-                See what 1% includes
+                See What 1% Includes
               </Link>
 
               <a
@@ -150,19 +150,19 @@ export default function HomePage() {
 
             <div className="mt-5 space-y-5">
               <Link href="/trust-estate" className="block group">
-                <div className="brand-serif text-xl group-hover:underline">Trustees & executors</div>
+                <div className="brand-serif text-xl group-hover:underline">Trustees & Executors</div>
                 <p className="mt-1 text-sm text-neutral-300">
                   Selling a home held in a trust or going through probate.
                 </p>
               </Link>
               <Link href="/55-plus-communities" className="block group">
-                <div className="brand-serif text-xl group-hover:underline">55+ homeowners</div>
+                <div className="brand-serif text-xl group-hover:underline">55+ Homeowners</div>
                 <p className="mt-1 text-sm text-neutral-300">
                   Selling in Oceana, Ocean Hills, Oaks North and other 55+ communities.
                 </p>
               </Link>
               <Link href="/insights/how-to-sell-a-house-in-a-trust-san-diego" className="block group">
-                <div className="brand-serif text-xl group-hover:underline">Families of a parent</div>
+                <div className="brand-serif text-xl group-hover:underline">Families of a Parent</div>
                 <p className="mt-1 text-sm text-neutral-300">
                   Handling a parent&apos;s home, often from out of the area.
                 </p>
@@ -188,7 +188,7 @@ export default function HomePage() {
           </div>
 
           <div className="card p-6">
-            <div className="brand-serif text-lg">Trust and estate sales.</div>
+            <div className="brand-serif text-lg">Trust and Estate Sales.</div>
             <p className="mt-2 text-sm text-neutral-600">
               Pricing and paperwork that hold up for beneficiaries, attorneys and the
               title company.
@@ -196,7 +196,7 @@ export default function HomePage() {
           </div>
 
           <div className="card p-6">
-            <div className="brand-serif text-lg">55+ community know-how.</div>
+            <div className="brand-serif text-lg">55+ Community Know-How.</div>
             <p className="mt-2 text-sm text-neutral-600">
               Age rules, HOA documents and the buyers who are looking in your community.
             </p>
@@ -211,7 +211,7 @@ export default function HomePage() {
             <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">
               Listing options
             </div>
-            <h2 className="mt-3 brand-serif text-3xl">Pay for the help you actually need.</h2>
+            <h2 className="mt-3 brand-serif text-3xl">Pay for the Help You Actually Need.</h2>
             <p className="mt-3 text-neutral-600">
               Every plan is a full MLS listing with Noah representing you. The difference
               is how much of the work he takes off your plate.
@@ -236,7 +236,7 @@ export default function HomePage() {
               href="/listing-fees"
               className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
             >
-              Compare plans and estimate your proceeds
+              Compare Plans and Estimate Your Proceeds
             </Link>
             <span className="text-xs text-neutral-500 max-w-md">{feeDisclosure}</span>
           </div>
@@ -264,7 +264,7 @@ export default function HomePage() {
 
             <div className="mt-3 grid md:grid-cols-2 gap-8 items-start">
               <div>
-                <h2 className="brand-serif text-3xl">Clarity, not chaos.</h2>
+                <h2 className="brand-serif text-3xl">Clarity, Not Chaos.</h2>
                 <p className="mt-3 text-neutral-600 max-w-prose">
                   Selling a home in a trust or estate comes with extra steps: confirming
                   authority, notifying beneficiaries, disclosures on a home you may never
@@ -273,10 +273,10 @@ export default function HomePage() {
 
                 <div className="mt-5 flex flex-wrap gap-4 text-sm">
                   <Link className="underline" href="/insights/how-to-sell-a-house-in-a-trust-san-diego">
-                    How to sell a house in a trust
+                    How to Sell a House in a Trust
                   </Link>
                   <Link className="underline" href="/trust-estate">
-                    Trust & estate services
+                    Trust & Estate Services
                   </Link>
                 </div>
               </div>
@@ -294,7 +294,7 @@ export default function HomePage() {
             </div>
             <div className="mt-4 grid md:grid-cols-2 gap-6">
               <div className="card p-6 bg-white">
-                <div className="brand-serif text-lg">Trust & estate sales</div>
+                <div className="brand-serif text-lg">Trust & Estate Sales</div>
                 <div className="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Trustees, executors and probate</div>
                 <ol className="mt-4 space-y-3 text-sm text-neutral-700">
                     <li className="flex gap-3">
@@ -312,15 +312,15 @@ export default function HomePage() {
                 </ol>
                 <div className="mt-5 flex flex-wrap gap-x-4 gap-y-1 text-sm">
                   <Link className="underline" href="/trust-estate">
-                    Trust & estate services
+                    Trust & Estate Services
                   </Link>
                   <Link className="underline" href="/checklists">
-                    Free checklist
+                    Free Checklist
                   </Link>
                 </div>
               </div>
               <div className="card p-6 bg-white">
-                <div className="brand-serif text-lg">55+ community homes</div>
+                <div className="brand-serif text-lg">55+ Community Homes</div>
                 <div className="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Ocean Hills, Oceana, Oaks North and more</div>
                 <ol className="mt-4 space-y-3 text-sm text-neutral-700">
                     <li className="flex gap-3">
@@ -338,15 +338,15 @@ export default function HomePage() {
                 </ol>
                 <div className="mt-5 flex flex-wrap gap-x-4 gap-y-1 text-sm">
                   <Link className="underline" href="/55-plus-communities">
-                    55+ communities
+                    55+ Communities
                   </Link>
                   <Link className="underline" href="/checklists">
-                    Free checklist
+                    Free Checklist
                   </Link>
                 </div>
               </div>
               <div className="card p-6 bg-white">
-                <div className="brand-serif text-lg">A parent's home</div>
+                <div className="brand-serif text-lg">A Parent's Home</div>
                 <div className="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Families, including from out of the area</div>
                 <ol className="mt-4 space-y-3 text-sm text-neutral-700">
                     <li className="flex gap-3">
@@ -364,15 +364,15 @@ export default function HomePage() {
                 </ol>
                 <div className="mt-5 flex flex-wrap gap-x-4 gap-y-1 text-sm">
                   <Link className="underline" href="/contact">
-                    Talk through your situation
+                    Talk Through Your Situation
                   </Link>
                   <Link className="underline" href="/checklists">
-                    Free checklist
+                    Free Checklist
                   </Link>
                 </div>
               </div>
               <div className="card p-6 bg-white">
-                <div className="brand-serif text-lg">Divorce sales</div>
+                <div className="brand-serif text-lg">Divorce Sales</div>
                 <div className="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Owners selling during or after a divorce</div>
                 <ol className="mt-4 space-y-3 text-sm text-neutral-700">
                     <li className="flex gap-3">
@@ -390,10 +390,10 @@ export default function HomePage() {
                 </ol>
                 <div className="mt-5 flex flex-wrap gap-x-4 gap-y-1 text-sm">
                   <Link className="underline" href="/insights/selling-a-house-during-divorce-san-diego">
-                    Selling during a divorce
+                    Selling During a Divorce
                   </Link>
                   <Link className="underline" href="/checklists">
-                    Free checklist
+                    Free Checklist
                   </Link>
                 </div>
               </div>
@@ -421,14 +421,14 @@ export default function HomePage() {
               <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">
                 55+ communities
               </div>
-              <h2 className="mt-3 brand-serif text-3xl">Selling in a 55+ community.</h2>
+              <h2 className="mt-3 brand-serif text-3xl">Selling in a 55+ Community.</h2>
               <p className="mt-2 text-neutral-600 max-w-prose">
                 Each community has its own rules, HOA and buyer pool. I price and market
                 your home for the people actually shopping there.
               </p>
             </div>
             <Link href="/55-plus-communities" className="hidden md:inline-flex pill">
-              All communities
+              All Communities
             </Link>
           </div>
 
@@ -455,7 +455,7 @@ export default function HomePage() {
 
           <div className="mt-6 md:hidden">
             <Link href="/55-plus-communities" className="underline text-sm">
-              All communities →
+              All Communities →
             </Link>
           </div>
         </div>
@@ -481,7 +481,7 @@ export default function HomePage() {
             </div>
 
             <h2 className="mt-3 brand-serif text-3xl">
-              San Diego County, with a focus on North County.
+              San Diego County, With a Focus on North County.
             </h2>
 
             <p className="mt-3 text-neutral-600 max-w-prose">
@@ -492,13 +492,13 @@ export default function HomePage() {
 
             <div className="mt-6 flex flex-wrap gap-4 text-sm">
               <Link className="underline" href="/service-areas">
-                Explore service areas
+                Explore Service Areas
               </Link>
               <Link className="underline" href="/insights">
-                Read seller guides
+                Read Seller Guides
               </Link>
               <Link className="underline" href="/contact">
-                Get my home&apos;s value
+                Get My Home&apos;s Value
               </Link>
             </div>
           </div>
@@ -559,7 +559,7 @@ export default function HomePage() {
               Start here
             </div>
             <h2 className="mt-3 brand-serif text-3xl">
-              What would your home sell for?
+              What Would Your Home Sell For?
             </h2>
             <p className="mt-3 text-neutral-200">
               Send the address and I&apos;ll reply with a price range, recent sales nearby
@@ -570,7 +570,7 @@ export default function HomePage() {
                 href="/contact"
                 className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
-                Get my home&apos;s value
+                Get My Home&apos;s Value
               </Link>
               <a
                 href={`tel:${site.phoneTel}`}

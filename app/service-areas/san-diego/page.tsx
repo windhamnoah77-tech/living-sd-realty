@@ -28,7 +28,7 @@ export default function SanDiegoAreas() {
           <span className="pill">San Diego · Trust & Estate · Investors</span>
 
           <h1 className="mt-5 text-4xl md:text-5xl leading-tight brand-serif">
-            San Diego trust &amp; estate real estate. Executed cleanly.
+            San Diego Trust &amp; Estate Real Estate. Executed Cleanly.
           </h1>
 
           <p className="mt-4 text-neutral-600 max-w-prose">
@@ -40,10 +40,10 @@ export default function SanDiegoAreas() {
 
           <div className="mt-7 flex flex-wrap gap-3">
             <Link className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition" href="/contact">
-              Schedule an intro call
+              Schedule an Intro Call
             </Link>
             <Link className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition" href="/insights">
-              Read insights
+              Read Insights
             </Link>
           </div>
         </div>
@@ -52,7 +52,7 @@ export default function SanDiegoAreas() {
       <section className="page-section pt-0">
         <div className="container grid md:grid-cols-2 gap-6">
           <div className="card p-7">
-            <h2 className="brand-serif text-2xl">Common neighborhoods</h2>
+            <h2 className="brand-serif text-2xl">Common Neighborhoods</h2>
             <p className="mt-3 text-sm text-neutral-600">
               Not limited to these. This is just where the work most commonly lands.
             </p>
@@ -71,7 +71,7 @@ export default function SanDiegoAreas() {
             <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">
               What to send first
             </div>
-            <h2 className="mt-3 brand-serif text-2xl">Facts over stories.</h2>
+            <h2 className="mt-3 brand-serif text-2xl">Facts Over Stories.</h2>
             <ul className="mt-5 space-y-2 text-sm text-neutral-700">
               <li className="flex gap-2">
                 <span className="mt-[6px] h-1.5 w-1.5 rounded-full bg-neutral-900 shrink-0" />
@@ -97,7 +97,7 @@ export default function SanDiegoAreas() {
 
         <div className="container mt-6">
           <Link className="underline text-sm" href="/service-areas">
-            ← Back to service areas
+            ← Back to Service Areas
           </Link>
         </div>
       </section>

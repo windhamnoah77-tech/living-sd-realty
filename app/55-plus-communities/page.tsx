@@ -18,19 +18,19 @@ export const metadata: Metadata = {
 
 const steps = [
   {
-    h: "Price against your own community",
+    h: "Price Against Your Own Community",
     p: "55+ homes sell to a specific pool of buyers. The right comparable sales come from inside your community, matched by floor plan, size and condition.",
   },
   {
-    h: "Get the HOA documents early",
+    h: "Get the HOA Documents Early",
     p: "Buyers review the rules, budget, reserves and any planned assessments. Ordering the resale package up front keeps escrow on schedule.",
   },
   {
-    h: "Market to qualified buyers",
+    h: "Market to Qualified Buyers",
     p: "Age-restricted communities have occupancy rules. Marketing reaches buyers who qualify, and offers are screened before you sign.",
   },
   {
-    h: "Plan the move with the sale",
+    h: "Plan the Move With the Sale",
     p: "Downsizing, moving closer to family or into care: the sale and the move need one timeline. Noah coordinates vendors, clean-out and access when needed.",
   },
 ];
@@ -44,7 +44,7 @@ export default function FiftyFivePlusPage() {
         <div className="container max-w-3xl">
           <span className="pill">55+ Communities · San Diego County</span>
           <h1 className="mt-5 text-4xl md:text-5xl leading-tight brand-serif">
-            Selling a home in a San Diego 55+ community.
+            Selling a Home in a San Diego 55+ Community.
           </h1>
           <p className="mt-4 text-neutral-600">
             Whether it&apos;s your own home or a parent&apos;s, selling in a 55+ community
@@ -56,13 +56,13 @@ export default function FiftyFivePlusPage() {
               href="/contact"
               className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
             >
-              Get my home&apos;s value
+              Get My Home&apos;s Value
             </Link>
             <Link
               href="/listing-fees"
               className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
             >
-              Listings starting at 1%
+              Listings Starting at 1%
             </Link>
           </div>
         </div>
@@ -82,7 +82,7 @@ export default function FiftyFivePlusPage() {
 
       <section className="page-section bg-neutral-50">
         <div className="container">
-          <h2 className="brand-serif text-3xl">Communities I work in</h2>
+          <h2 className="brand-serif text-3xl">Communities I Work In</h2>
           <p className="mt-2 text-neutral-600 max-w-prose">
             Don&apos;t see yours? I work across San Diego County&apos;s 55+ communities.
             Send the address and I&apos;ll pull recent sales from your community.
@@ -132,7 +132,7 @@ export default function FiftyFivePlusPage() {
       <section className="page-section">
         <div className="container">
           <div className="card p-8 md:p-10 bg-neutral-900 text-white">
-            <h2 className="brand-serif text-3xl">What would your home sell for?</h2>
+            <h2 className="brand-serif text-3xl">What Would Your Home Sell For?</h2>
             <p className="mt-3 text-neutral-200 max-w-prose">
               Send your address and I&apos;ll reply with recent sales in your community,
               a price range and what you&apos;d likely walk away with.
@@ -142,7 +142,7 @@ export default function FiftyFivePlusPage() {
                 href="/contact"
                 className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
-                Get my home&apos;s value
+                Get My Home&apos;s Value
               </Link>
               <a
                 href={`tel:${site.phoneTel}`}

@@ -28,7 +28,7 @@ type Box = {
 
 const howIWork: Box[] = [
   {
-    title: "Criteria first. No noise.",
+    title: "Criteria First. No Noise.",
     body:
       "You give me a buy box. I send curated opportunities that actually match: MLS and off-market, without flooding you.",
     bullets: [
@@ -38,7 +38,7 @@ const howIWork: Box[] = [
     ],
   },
   {
-    title: "Underwriting that’s conservative.",
+    title: "Underwriting That’s Conservative.",
     body:
       "I’d rather kill a deal early than sell you a dream. Assumptions are stated clearly so you can move decisively.",
     bullets: [
@@ -48,7 +48,7 @@ const howIWork: Box[] = [
     ],
   },
   {
-    title: "Clean terms. Fast execution.",
+    title: "Clean Terms. Fast Execution.",
     body:
       "Winning offers are simple and credible. Timelines are tight. Communication is clean. Closings are quiet.",
     bullets: [
@@ -81,7 +81,7 @@ export default function InvestorsPage() {
             <span className="pill">Investors · On-Market + Off-Market · California</span>
 
             <h1 className="mt-5 text-4xl md:text-5xl leading-tight brand-serif">
-              Investor representation built around criteria, underwriting, and execution.
+              Investor Representation Built Around Criteria, Underwriting, and Execution.
             </h1>
 
             <p className="mt-4 text-neutral-600 max-w-prose">
@@ -96,13 +96,13 @@ export default function InvestorsPage() {
                 href="/contact"
                 className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
-                Send buy box
+                Send Buy Box
               </Link>
               <Link
                 href="/opportunities"
                 className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
               >
-                View opportunities
+                View Opportunities
               </Link>
             </div>
 
@@ -119,7 +119,7 @@ export default function InvestorsPage() {
               What you get
             </div>
             <div className="mt-3 brand-serif text-2xl">
-              A tighter pipeline and cleaner execution.
+              A Tighter Pipeline and Cleaner Execution.
             </div>
             <p className="mt-3 text-sm text-neutral-200">
               Curated deals. Clear assumptions. Strong offer posture. Less back-and-forth.
@@ -153,14 +153,14 @@ export default function InvestorsPage() {
         <div className="container">
           <div className="flex items-end justify-between gap-4">
             <div>
-              <h2 className="brand-serif text-3xl">How I work</h2>
+              <h2 className="brand-serif text-3xl">How I Work</h2>
               <p className="mt-2 text-neutral-600 max-w-prose">
                 If you want a deal feed, go subscribe to the internet. If you want a
                 filtered pipeline and disciplined execution, this is the lane.
               </p>
             </div>
             <Link href="/contact" className="hidden md:inline-flex pill">
-              Send criteria
+              Send Criteria
             </Link>
           </div>
 
@@ -191,7 +191,7 @@ export default function InvestorsPage() {
               Investor intake
             </div>
             <h2 className="mt-3 brand-serif text-3xl">
-              Your buy box is the filter.
+              Your Buy Box Is the Filter.
             </h2>
             <p className="mt-3 text-neutral-600 max-w-prose">
               Send your criteria once. I’ll confirm the box and start sourcing within it.
@@ -213,7 +213,7 @@ export default function InvestorsPage() {
                   Start here
                 </div>
                 <div className="mt-3 brand-serif text-2xl">
-                  Send criteria + proof of funds.
+                  Send Criteria + Proof of Funds.
                 </div>
                 <p className="mt-3 text-sm text-neutral-600">
                   One message with your buy box and POF (or financing plan) is enough to
@@ -225,13 +225,13 @@ export default function InvestorsPage() {
                     href="/contact"
                     className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
                   >
-                    Send buy box
+                    Send Buy Box
                   </Link>
                   <Link
                     href="/process"
                     className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
                   >
-                    View process
+                    View Process
                   </Link>
                 </div>
 
@@ -250,7 +250,7 @@ export default function InvestorsPage() {
           <h2 className="brand-serif text-3xl">Investor FAQ</h2>
           <div className="mt-8 grid md:grid-cols-2 gap-6">
             <div className="card p-7">
-              <div className="brand-serif text-xl">Do you do off-market?</div>
+              <div className="brand-serif text-xl">Do You Do Off-Market?</div>
               <p className="mt-3 text-sm text-neutral-600">
                 Yes, when it matches your criteria and the numbers justify it. If the deal
                 doesn’t pencil, I’ll tell you quickly.
@@ -258,7 +258,7 @@ export default function InvestorsPage() {
             </div>
 
             <div className="card p-7">
-              <div className="brand-serif text-xl">Do you work with new investors?</div>
+              <div className="brand-serif text-xl">Do You Work With New Investors?</div>
               <p className="mt-3 text-sm text-neutral-600">
                 If you have clear criteria and the ability to perform, yes. If you’re still
                 “kinda thinking about it,” we should tighten your buy box first.
@@ -266,7 +266,7 @@ export default function InvestorsPage() {
             </div>
 
             <div className="card p-7">
-              <div className="brand-serif text-xl">What markets do you cover?</div>
+              <div className="brand-serif text-xl">What Markets Do You Cover?</div>
               <p className="mt-3 text-sm text-neutral-600">
                 San Diego is primary. Bay Area and Los Angeles are available by request,
                 especially for multi-market families and investors.
@@ -274,7 +274,7 @@ export default function InvestorsPage() {
             </div>
 
             <div className="card p-7">
-              <div className="brand-serif text-xl">How do you evaluate a deal?</div>
+              <div className="brand-serif text-xl">How Do You Evaluate a Deal?</div>
               <p className="mt-3 text-sm text-neutral-600">
                 Conservative assumptions, downside framing, and clear comps. If the returns
                 only work in a perfect world, it’s not a real deal.
@@ -292,7 +292,7 @@ export default function InvestorsPage() {
               Next step
             </div>
             <h2 className="mt-3 brand-serif text-3xl">
-              Send your buy box and I’ll reply with a clean plan.
+              Send Your Buy Box and I’ll Reply With a Clean Plan.
             </h2>
             <p className="mt-3 text-neutral-200 max-w-prose">
               Criteria + budget + timeline + POF/financing plan. That’s enough to start.
@@ -302,13 +302,13 @@ export default function InvestorsPage() {
                 href="/contact"
                 className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
-                Send buy box
+                Send Buy Box
               </Link>
               <Link
                 href="/opportunities"
                 className="px-5 py-3 rounded-2xl border border-white/40 text-white hover:border-white transition"
               >
-                View opportunities
+                View Opportunities
               </Link>
             </div>
           </div>
