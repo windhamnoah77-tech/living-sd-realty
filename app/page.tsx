@@ -313,15 +313,15 @@ export default function HomePage() {
                 <div className="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Trustees, executors and probate</div>
                 <ol className="mt-4 space-y-3 text-sm text-neutral-700">
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">1</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">1</span>
                       <span>Confirm who can sign and gather the trust or court papers.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">2</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">2</span>
                       <span>Price from recent comparable sales and plan any prep.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">3</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">3</span>
                       <span>List, negotiate and close, coordinating with your attorney and CPA.</span>
                     </li>
                 </ol>
@@ -339,15 +339,15 @@ export default function HomePage() {
                 <div className="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Ocean Hills, Oceana, Oaks North and more</div>
                 <ol className="mt-4 space-y-3 text-sm text-neutral-700">
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">1</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">1</span>
                       <span>Price by floor plan and lot, using sales in your community.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">2</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">2</span>
                       <span>Order the HOA resale documents early and plan gated showings.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">3</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">3</span>
                       <span>Market to the buyers shopping that community and close on schedule.</span>
                     </li>
                 </ol>
@@ -365,15 +365,15 @@ export default function HomePage() {
                 <div className="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Families, including from out of the area</div>
                 <ol className="mt-4 space-y-3 text-sm text-neutral-700">
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">1</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">1</span>
                       <span>One call to map the plan: who signs, timing and the move.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">2</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">2</span>
                       <span>I line up cleanout, repairs and vendors, and handle access.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">3</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">3</span>
                       <span>List and sell, with written updates to everyone who needs them.</span>
                     </li>
                 </ol>
@@ -391,15 +391,15 @@ export default function HomePage() {
                 <div className="mt-1 text-xs uppercase tracking-[0.15em] text-neutral-500">Owners selling during or after a divorce</div>
                 <ol className="mt-4 space-y-3 text-sm text-neutral-700">
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">1</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">1</span>
                       <span>Agree on value from a neutral market analysis both of you see.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">2</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">2</span>
                       <span>Set ground rules in writing: price, reductions and offers.</span>
                     </li>
                     <li className="flex gap-3">
-                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-black text-[11px] font-semibold text-white">3</span>
+                      <span className="mt-[2px] flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-gold text-[11px] font-semibold text-black">3</span>
                       <span>Equal, written updates to both owners from listing to close.</span>
                     </li>
                 </ol>
