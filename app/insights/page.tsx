@@ -188,17 +188,25 @@ export default async function InsightsIndex({
 
           <div className="mt-10 card p-7 bg-neutral-50">
             <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">
-              SEO positioning (for Google + humans)
+              Selling a home for a trust, an estate or a parent?
             </div>
             <p className="mt-4 text-neutral-700 max-w-prose">
-              <span className="font-semibold">
-                Trust &amp; estate real estate in San Diego
-              </span>{" "}
-              is not a standard retail sale. Trustees and executors need defensible
-              valuation logic, disciplined disclosures, tight terms, and a clean file
-              from listing to close. Investors need conservative underwriting, fast
-              execution, and a pipeline that’s filtered, not noisy.
+              These guides cover the steps, but every situation is different. If you
+              are a trustee, executor, heir or a 55+ owner getting ready to sell, a
+              short call can tell you what your home is worth today, what you would
+              net, and what to do first. Full-service listings start at 1%.
             </p>
+            <div className="mt-6 flex flex-wrap gap-4 text-sm">
+              <Link className="underline" href="/contact">
+                Talk through your situation
+              </Link>
+              <Link className="underline" href="/listing-fees">
+                See listing fees
+              </Link>
+              <a className="underline" href="tel:+17073056499">
+                Call (707) 305-6499
+              </a>
+            </div>
           </div>
         </div>
       </section>
