@@ -44,8 +44,8 @@ export const communities: Community[] = [
         { label: "Location", value: "Oceanside, North San Diego County" },
         { label: "Homes", value: "About 2,300" },
         { label: "Built", value: "1964–1984" },
-        { label: "Home types", value: "Single-family and attached (duplex to condo)" },
-        { label: "Age-restricted", value: "Yes, 55+" },
+        { label: "Home Types", value: "Single-family and attached (duplex to condo)" },
+        { label: "Age-Restricted", value: "Yes, 55+" },
         { label: "Gated", value: "No" },
       ],
       amenities: [
@@ -56,23 +56,23 @@ export const communities: Community[] = [
       ],
       sellerNotes: [
         {
-          h: "Price by neighborhood and home type",
+          h: "Price by Neighborhood and Home Type",
           p: "An attached garden unit and a single-family home in Oceana are different products with different buyers. Comparable sales need to match the neighborhood, home type, square footage and garage setup, or the price will be off.",
         },
         {
-          h: "Inspect the older systems first",
+          h: "Inspect the Older Systems First",
           p: "Many homes here are 40 to 60 years old. Sewer lines, electrical panels, plumbing, roofs and windows are what buyers' inspectors focus on. A pre-listing inspection and a sewer camera scope let you fix or price around issues before a buyer uses them to renegotiate.",
         },
         {
-          h: "Order HOA documents early",
+          h: "Order HOA Documents Early",
           p: "Buyers will review the association's rules, budget, reserves and any planned assessments. Requesting the resale package as soon as you decide to sell avoids delays in escrow and lets us answer buyer questions up front.",
         },
         {
-          h: "Know who can buy",
+          h: "Know Who Can Buy",
           p: "Age-restricted communities have occupancy rules buyers must meet. Confirm the current rules with the HOA so we market to qualified buyers and avoid surprises after an offer.",
         },
         {
-          h: "Selling a parent's home or a trust property",
+          h: "Selling a Parent's Home or a Trust Property",
           p: "Many Oceana sales are handled by adult children or trustees. Noah can manage the clean-out, vendors, access and updates if family lives out of the area.",
         },
       ],
@@ -112,9 +112,9 @@ export const communities: Community[] = [
         { label: "Location", value: "Oceanside, about 4 miles from the coast" },
         { label: "Homes", value: "About 1,630" },
         { label: "Built", value: "1984–1999, in three phases" },
-        { label: "Floor plans", value: "17, about 900 to 2,800 sq ft" },
-        { label: "Home types", value: "Single-family and attached (duplex)" },
-        { label: "Age-restricted", value: "Yes, 55+" },
+        { label: "Floor Plans", value: "17, about 900 to 2,800 sq ft" },
+        { label: "Home Types", value: "Single-family and attached (duplex)" },
+        { label: "Age-Restricted", value: "Yes, 55+" },
         { label: "Gated", value: "Yes" },
       ],
       amenities: [
@@ -125,23 +125,23 @@ export const communities: Community[] = [
       ],
       sellerNotes: [
         {
-          h: "Price by floor plan, not by street",
+          h: "Price by Floor Plan, Not by Street",
           p: "Buyers in Ocean Hills shop by model. Comparable sales should match your floor plan, square footage, garage size and any additions or upgrades. Golf course and view lots usually sell at a premium, so lot position matters as much as the house.",
         },
         {
-          h: "Present the updates buyers notice",
+          h: "Present the Updates Buyers Notice",
           p: "Homes here are 25 to 40 years old. Kitchens, baths, flooring, windows and HVAC are what separate the top sales from the rest. Original-condition homes still sell well when priced for it; the key is matching price to condition.",
         },
         {
-          h: "Order the HOA resale package early",
+          h: "Order the HOA Resale Package Early",
           p: "Buyers will review the association's rules, budget, reserves and any planned projects. Ordering the resale documents when you decide to sell keeps escrow on schedule.",
         },
         {
-          h: "Plan showings around the gate",
+          h: "Plan Showings Around the Gate",
           p: "Gated access means showings need coordination. A clear access plan, and an agent who handles it, keeps buyer traffic steady without disrupting you or your neighbors.",
         },
         {
-          h: "Selling for a parent or a trust",
+          h: "Selling for a Parent or a Trust",
           p: "Many Ocean Hills sales are handled by adult children or trustees. Noah can manage the clean-out, vendors, gate access and updates when family lives out of the area.",
         },
       ],
@@ -533,9 +533,9 @@ export const communities: Community[] = [
         { label: "Location", value: "Rancho Bernardo, San Diego" },
         { label: "Homes", value: "About 1,960" },
         { label: "Built", value: "1976–1987" },
-        { label: "Home types", value: "Condos, attached and single-family" },
+        { label: "Home Types", value: "Condos, attached and single-family" },
         { label: "Neighborhoods", value: "8 (incl. Chapala, Mirador, The Greens, Haciendas)" },
-        { label: "Age-restricted", value: "Yes, 55+" },
+        { label: "Age-Restricted", value: "Yes, 55+" },
         { label: "Gated", value: "No (Chapala has a gated entry)" },
       ],
       amenities: [
@@ -546,23 +546,23 @@ export const communities: Community[] = [
       ],
       sellerNotes: [
         {
-          h: "Price within your own neighborhood",
+          h: "Price Within Your Own Neighborhood",
           p: "A Haciendas condo, an Oaks North Villas twin home and a Chapala single-family home are different products with different buyers and HOAs. The right comparable sales come from your own neighborhood and home type first.",
         },
         {
-          h: "Know your HOA, and the master association",
+          h: "Know Your HOA, and the Master Association",
           p: "Many Oaks North homes belong to a neighborhood HOA as well as broader community associations. Buyers will ask what dues cover, so ordering every resale package early avoids surprises and delays in escrow.",
         },
         {
-          h: "Inspect the systems first",
+          h: "Inspect the Systems First",
           p: "At 40 to 50 years old, these homes draw buyer attention to roofs, plumbing, electrical panels, HVAC and windows. A pre-listing inspection lets you fix or price around issues before a buyer uses them to renegotiate.",
         },
         {
-          h: "Single-level living is the selling point",
+          h: "Single-Level Living Is the Selling Point",
           p: "Buyers come to Oaks North for single-level homes, golf and Rancho Bernardo convenience. Marketing should lead with the floor plan, the setting and the neighborhood, not just the square footage.",
         },
         {
-          h: "Selling for a parent or a trust",
+          h: "Selling for a Parent or a Trust",
           p: "Many Oaks North sales are handled by adult children or trustees. Noah can manage the clean-out, vendors, access and updates when family lives out of the area.",
         },
       ],

@@ -27,7 +27,7 @@ const GUIDE_SLUG = "trust-sale-checklist-trustees-executors-san-diego";
 
 const articles: Article[] = [
   {
-    title: "Trust sale checklist for trustees & executors (San Diego)",
+    title: "Trust Sale Checklist for Trustees & Executors (San Diego)",
     excerpt:
       "A practical checklist to keep the sale defensible: documents, disclosures, pricing rationale, timelines, and how to avoid messy beneficiary fallout.",
     lane: "Trust & Estate",
@@ -36,7 +36,7 @@ const articles: Article[] = [
     readTime: "6 min",
   },
   {
-    title: "How to price a trust property with defensible valuation",
+    title: "How to Price a Trust Property With Defensible Valuation",
     excerpt:
       "Comps are the beginning, not the conclusion. Here’s how to build a pricing rationale that holds up under fiduciary scrutiny.",
     lane: "Trust & Estate",
@@ -45,7 +45,7 @@ const articles: Article[] = [
     readTime: "7 min",
   },
   {
-    title: "Occupied inherited property: tenants, cash-for-keys, and clean options",
+    title: "Occupied Inherited Property: Tenants, Cash-for-Keys, and Clean Options",
     excerpt:
       "What trustees/executors can do when the property isn’t vacant, and how to keep the process ethical, lawful, and efficient.",
     lane: "Trust & Estate",
@@ -54,7 +54,7 @@ const articles: Article[] = [
     readTime: "6 min",
   },
   {
-    title: "Off-market real estate in San Diego: when it actually makes sense",
+    title: "Off-Market Real Estate in San Diego: When It Actually Makes Sense",
     excerpt:
       "Off-market isn’t automatically a deal. Here’s when it’s smart, when it’s marketing, and how to underwrite without fairy dust.",
     lane: "Investors",
@@ -63,7 +63,7 @@ const articles: Article[] = [
     readTime: "5 min",
   },
   {
-    title: "Investor underwriting: conservative assumptions that win long-term",
+    title: "Investor Underwriting: Conservative Assumptions That Win Long-Term",
     excerpt:
       "A simple underwriting framework: rent assumptions, expenses, repairs, vacancy, and how to not lie to yourself in Excel.",
     lane: "Investors",
@@ -100,7 +100,7 @@ export default function InsightsClient() {
           <span className="pill">Insights · Trust & Estate · Investors</span>
 
           <h1 className="mt-5 text-4xl md:text-5xl leading-tight brand-serif">
-            Clear guidance. Defensible decisions. No fluff.
+            Clear Guidance. Defensible Decisions. No Fluff.
           </h1>
 
           <p className="mt-4 text-neutral-600 max-w-prose">
@@ -113,7 +113,7 @@ export default function InsightsClient() {
               href={`/insights/${GUIDE_SLUG}`}
               className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
             >
-              Read the guide
+              Read the Guide
             </Link>
 
             <div className="flex flex-wrap gap-3">

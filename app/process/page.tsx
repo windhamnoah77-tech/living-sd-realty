@@ -30,7 +30,7 @@ type Step = {
 const trustSteps: Step[] = [
   {
     k: "01",
-    title: "Intake + authority check",
+    title: "Intake + Authority Check",
     body:
       "Before we talk price, we clarify who has authority to sign and what constraints exist (trust terms, probate posture, beneficiary dynamics, occupancy).",
     bullets: [
@@ -41,7 +41,7 @@ const trustSteps: Step[] = [
   },
   {
     k: "02",
-    title: "Defensible valuation",
+    title: "Defensible Valuation",
     body:
       "Not a guess. A valuation story you can defend later: comps, absorption, condition, buyer psychology, and risk framing.",
     bullets: [
@@ -52,7 +52,7 @@ const trustSteps: Step[] = [
   },
   {
     k: "03",
-    title: "Prep plan (optional, controlled)",
+    title: "Prep Plan (Optional, Controlled)",
     body:
       "If prep makes sense, we keep it tight: only what moves the needle. If it doesn’t, we sell as-is with disciplined presentation and documentation.",
     bullets: [
@@ -63,7 +63,7 @@ const trustSteps: Step[] = [
   },
   {
     k: "04",
-    title: "Marketing that doesn’t look cheap",
+    title: "Marketing That Doesn’t Look Cheap",
     body:
       "Editorial-grade marketing: clean visuals, sharp copy, and positioning that attracts serious buyers without turning the sale into a circus.",
     bullets: [
@@ -74,7 +74,7 @@ const trustSteps: Step[] = [
   },
   {
     k: "05",
-    title: "Offer strategy + risk control",
+    title: "Offer Strategy + Risk Control",
     body:
       "This is where deals die. I run a tight offer process: verify strength, tighten terms, and keep the file clean for fiduciary review.",
     bullets: [
@@ -85,7 +85,7 @@ const trustSteps: Step[] = [
   },
   {
     k: "06",
-    title: "Escrow execution + clean close",
+    title: "Escrow Execution + Clean Close",
     body:
       "The goal is a quiet, predictable close. No surprises, no disorganized paper trail, no late chaos.",
     bullets: [
@@ -99,7 +99,7 @@ const trustSteps: Step[] = [
 const investorSteps: Step[] = [
   {
     k: "01",
-    title: "Criteria + underwriting rules",
+    title: "Criteria + Underwriting Rules",
     body:
       "You send criteria. I confirm the box. We agree on underwriting assumptions up front so we’re not arguing later.",
     bullets: [
@@ -110,7 +110,7 @@ const investorSteps: Step[] = [
   },
   {
     k: "02",
-    title: "Sourcing (on- + off-market)",
+    title: "Sourcing (On- + Off-Market)",
     body:
       "Some deals are MLS. Some are not. Either way: I filter hard so you don’t waste time on junk.",
     bullets: [
@@ -121,7 +121,7 @@ const investorSteps: Step[] = [
   },
   {
     k: "03",
-    title: "Offer construction + leverage",
+    title: "Offer Construction + Leverage",
     body:
       "Clean terms win. Speed and certainty win. I structure offers to reduce deal friction and protect downside.",
     bullets: [
@@ -132,7 +132,7 @@ const investorSteps: Step[] = [
   },
   {
     k: "04",
-    title: "Execution to close",
+    title: "Execution to Close",
     body:
       "You want a quiet close: clean docs, clean communication, clean timeline.",
     bullets: [
@@ -174,7 +174,7 @@ export default function ProcessPage() {
           <span className="pill">Process · Trust & Estate · Investors</span>
 
           <h1 className="mt-5 text-4xl md:text-5xl leading-tight brand-serif">
-            A disciplined process for high-stakes real estate decisions.
+            A Disciplined Process for High-Stakes Real Estate Decisions.
           </h1>
 
           <p className="mt-4 text-neutral-600 max-w-prose">
@@ -188,19 +188,19 @@ export default function ProcessPage() {
               href="/contact"
               className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
             >
-              Schedule an intro call
+              Schedule an Intro Call
             </Link>
             <Link
               href="/trust-estate"
               className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
             >
-              Trust &amp; estate lane
+              Trust &amp; Estate Lane
             </Link>
             <Link
               href="/investors"
               className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
             >
-              Investor lane
+              Investor Lane
             </Link>
           </div>
 
@@ -215,14 +215,14 @@ export default function ProcessPage() {
         <div className="container">
           <div className="flex items-end justify-between gap-4">
             <div>
-              <h2 className="brand-serif text-3xl">Trust &amp; estate process</h2>
+              <h2 className="brand-serif text-3xl">Trust &amp; Estate Process</h2>
               <p className="mt-2 text-neutral-600 max-w-prose">
                 Built for trustees, executors, heirs, and the professionals around them.
                 The goal is a defensible decision and a clean paper trail.
               </p>
             </div>
             <Link href="/contact" className="hidden md:inline-flex pill">
-              Start here
+              Start Here
             </Link>
           </div>
 
@@ -239,14 +239,14 @@ export default function ProcessPage() {
         <div className="container">
           <div className="flex items-end justify-between gap-4">
             <div>
-              <h2 className="brand-serif text-3xl">Investor process</h2>
+              <h2 className="brand-serif text-3xl">Investor Process</h2>
               <p className="mt-2 text-neutral-600 max-w-prose">
                 Clear criteria. Conservative underwriting. Clean terms. Fast execution.
                 No spam deal feed.
               </p>
             </div>
             <Link href="/opportunities" className="hidden md:inline-flex pill">
-              View opportunities
+              View Opportunities
             </Link>
           </div>
 
@@ -265,7 +265,7 @@ export default function ProcessPage() {
             <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">
               What I need from you
             </div>
-            <h2 className="mt-3 brand-serif text-3xl">To move fast, we start with facts.</h2>
+            <h2 className="mt-3 brand-serif text-3xl">To Move Fast, We Start With Facts.</h2>
             <ul className="mt-5 space-y-3 text-sm text-neutral-700">
               <li className="flex gap-2">
                 <span className="mt-[6px] h-1.5 w-1.5 rounded-full bg-neutral-900 shrink-0" />
@@ -291,7 +291,7 @@ export default function ProcessPage() {
               Clean next step
             </div>
             <h2 className="mt-3 brand-serif text-3xl">
-              One short call. Clear plan. Tight execution.
+              One Short Call. Clear Plan. Tight Execution.
             </h2>
             <p className="mt-3 text-neutral-200">
               If you’re a trustee or executor, we’ll focus on defensible pricing and a
@@ -302,13 +302,13 @@ export default function ProcessPage() {
                 href="/contact"
                 className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
-                Schedule an intro call
+                Schedule an Intro Call
               </Link>
               <Link
                 href="/contact"
                 className="px-5 py-3 rounded-2xl border border-white/40 text-white hover:border-white transition"
               >
-                Send details
+                Send Details
               </Link>
             </div>
             <div className="mt-5 text-xs text-neutral-300">

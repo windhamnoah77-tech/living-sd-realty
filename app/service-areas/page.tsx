@@ -39,7 +39,7 @@ export default function ServiceAreasPage() {
     mainEntity: [
       {
         "@type": "Question",
-        name: "Do you only work in San Diego?",
+        name: "Do You Only Work in San Diego?",
         acceptedAnswer: {
           "@type": "Answer",
           text:
@@ -48,7 +48,7 @@ export default function ServiceAreasPage() {
       },
       {
         "@type": "Question",
-        name: "Do you handle trust and estate property sales outside San Diego?",
+        name: "Do You Handle Trust and Estate Property Sales Outside San Diego?",
         acceptedAnswer: {
           "@type": "Answer",
           text:
@@ -65,7 +65,7 @@ export default function ServiceAreasPage() {
           <span className="pill">Service Areas · Trust & Estate · Investors</span>
 
           <h1 className="mt-5 text-4xl md:text-5xl leading-tight brand-serif">
-            San Diego first. Bay Area and Los Angeles by request.
+            San Diego First. Bay Area and Los Angeles by Request.
           </h1>
 
           <p className="mt-4 text-neutral-600 max-w-prose">
@@ -80,13 +80,13 @@ export default function ServiceAreasPage() {
               href="/trust-estate"
               className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
             >
-              Trust &amp; estate lane
+              Trust &amp; Estate Lane
             </Link>
             <Link
               href="/investors"
               className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition"
             >
-              Investors lane
+              Investors Lane
             </Link>
             <Link
               href="/contact"
