@@ -386,6 +386,17 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* IMAGE: Oceanside pier (Unsplash, Lance Anderson, Unsplash License) */}
+      <div className="container -mt-2 mb-2">
+        <Image
+          src="https://images.unsplash.com/photo-1749054898478-3fca1e2bd6db?fm=jpg&q=80&w=2400"
+          alt="People walking along the pier in Oceanside, California"
+          width={1200}
+          height={600}
+          className="w-full rounded-2xl object-cover max-h-[420px]"
+        />
+      </div>
+
       {/* SERVICE AREAS */}
       <section className="page-section bg-neutral-50">
         <div className="container">
