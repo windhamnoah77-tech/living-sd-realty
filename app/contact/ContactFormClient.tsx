@@ -114,7 +114,7 @@ export default function ContactFormClient() {
       <button
         type="submit"
         disabled={status === "sending"}
-        className="mt-2 w-full px-5 py-3 rounded-2xl border border-black bg-black text-white hover:bg-white hover:text-black transition disabled:opacity-60"
+        className="mt-2 w-full px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition disabled:opacity-60"
       >
         {status === "sending" ? "Sending…" : "Send"}
       </button>

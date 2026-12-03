@@ -240,7 +240,7 @@ export default function ContactPage() {
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full rounded-2xl border border-black bg-black px-5 py-3 text-white hover:bg-white hover:text-black transition disabled:opacity-60"
+                className="w-full rounded-2xl border border-gold bg-gold px-5 py-3 text-black hover:bg-gold-dark hover:border-gold-dark transition disabled:opacity-60"
               >
                 {loading ? "Sending..." : "Send"}
               </button>

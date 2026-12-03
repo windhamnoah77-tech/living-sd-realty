@@ -119,7 +119,7 @@ export default async function InsightsIndex({
 
             <Link
               href="/contact"
-              className="px-5 py-3 rounded-2xl border border-black bg-black text-white hover:bg-white hover:text-black transition"
+              className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
             >
               Schedule an intro call
             </Link>

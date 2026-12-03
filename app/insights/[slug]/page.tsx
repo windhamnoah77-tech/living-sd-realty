@@ -164,7 +164,7 @@ export default async function InsightPage({
               <div className="mt-6">
                 <Link
                   href="/contact"
-                  className="inline-flex px-5 py-3 rounded-2xl border border-black bg-black text-white hover:bg-white hover:text-black transition"
+                  className="inline-flex px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
                 >
                   Talk through your situation
                 </Link>
@@ -230,7 +230,7 @@ export default async function InsightPage({
               <div className="mt-6 flex flex-wrap gap-3">
                 <Link
                   href="/contact"
-                  className="px-5 py-3 rounded-2xl border border-white bg-white text-black hover:bg-neutral-900 hover:text-white transition"
+                  className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
                 >
                   Get my home&apos;s value
                 </Link>

@@ -115,7 +115,7 @@ export default function HomePage() {
             <div className="mt-7 flex flex-wrap gap-3">
               <Link
                 href="/contact"
-                className="px-5 py-3 rounded-2xl border border-black bg-black text-white hover:bg-white hover:text-black transition"
+                className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
                 Get my home&apos;s value
               </Link>
@@ -176,18 +176,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* IMAGE: Hero banner */}
-      <div className="container -mt-2 mb-2">
-        <Image
-          src="/images/placeholder-1.jpg"
-          alt="Coastal San Diego home for sale"
-          width={1200}
-          height={600}
-          className="w-full rounded-2xl object-cover max-h-[480px]"
-          priority
-        />
-      </div>
-
       {/* VALUE PROPS */}
       <section className="page-section pt-0">
         <div className="container grid md:grid-cols-3 gap-6">
@@ -246,7 +234,7 @@ export default function HomePage() {
           <div className="mt-6 flex flex-wrap items-center gap-4 text-sm">
             <Link
               href="/listing-fees"
-              className="px-5 py-3 rounded-2xl border border-black bg-black text-white hover:bg-white hover:text-black transition"
+              className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
             >
               Compare plans and estimate your proceeds
             </Link>
@@ -254,6 +242,17 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* IMAGE: Hero banner */}
+      <div className="container -mt-2 mb-2">
+        <Image
+          src="/images/placeholder-1.jpg"
+          alt="Coastal San Diego home for sale"
+          width={1200}
+          height={600}
+          className="w-full rounded-2xl object-cover max-h-[480px]"
+        />
+      </div>
 
       {/* TRUST SIGNALS */}
       <section className="page-section">
@@ -327,11 +326,11 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* IMAGE */}
+      {/* IMAGE: Coastal home (Unsplash, Allison Huang, Unsplash License) */}
       <div className="container -mt-2 mb-2">
         <Image
-          src="/images/placeholder-2.jpg"
-          alt="Bright living room in a San Diego home prepared for sale"
+          src="/images/coastal-home.jpg"
+          alt="Beachfront home above the surf on the Southern California coast"
           width={1200}
           height={600}
           className="w-full rounded-2xl object-cover max-h-[420px]"
@@ -385,6 +384,17 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* IMAGE */}
+      <div className="container -mt-2 mb-2">
+        <Image
+          src="/images/placeholder-2.jpg"
+          alt="Bright living room in a San Diego home prepared for sale"
+          width={1200}
+          height={600}
+          className="w-full rounded-2xl object-cover max-h-[420px]"
+        />
+      </div>
 
       {/* SERVICE AREAS */}
       <section className="page-section bg-neutral-50">
@@ -482,7 +492,7 @@ export default function HomePage() {
             <div className="mt-6 flex flex-wrap gap-3">
               <Link
                 href="/contact"
-                className="px-5 py-3 rounded-2xl border border-white bg-white text-black hover:bg-neutral-900 hover:text-white transition"
+                className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
                 Get my home&apos;s value
               </Link>

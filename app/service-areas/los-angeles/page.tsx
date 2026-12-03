@@ -26,7 +26,7 @@ export default function LosAngelesPage() {
           </p>
 
           <div className="mt-7 flex flex-wrap gap-3">
-            <Link className="px-5 py-3 rounded-2xl border border-black bg-black text-white hover:bg-white hover:text-black transition" href="/contact">
+            <Link className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition" href="/contact">
               Schedule an intro call
             </Link>
             <Link className="px-5 py-3 rounded-2xl border border-neutral-300 text-neutral-800 hover:border-black transition" href="/opportunities">
