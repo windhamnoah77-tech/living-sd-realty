@@ -386,17 +386,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* IMAGE: 55+ golf community (Unsplash, Rebekah Mogee, Unsplash License) */}
-      <div className="container -mt-2 mb-2">
-        <Image
-          src="https://images.unsplash.com/photo-1701020832735-20db45473441?fm=jpg&q=80&w=2400"
-          alt="Palm-lined golf course and lake in a Southern California 55+ community"
-          width={1200}
-          height={600}
-          className="w-full rounded-2xl object-cover max-h-[420px]"
-        />
-      </div>
-
       {/* SERVICE AREAS */}
       <section className="page-section bg-neutral-50">
         <div className="container">
