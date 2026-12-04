@@ -1,0 +1,7 @@
+# Search Topics Log
+
+Target search queries for the Friday general buyer/seller posts. Kept outside content/insights/ because the site renders .md files there as posts.
+
+| Date | Target query | Source | Post slug |
+|---|---|---|---|
+| 2026-12-04 | how much does it cost to sell a house in San Diego | List (backup seller topic #1); Search Console top queries were trust/FHA/divorce only; questions from search results | cost-to-sell-a-house-san-diego |
