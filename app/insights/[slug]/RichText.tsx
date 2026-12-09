@@ -4,40 +4,67 @@ import { posts } from "../_posts";
 import { communityPages } from "../../lib/communities";
 
 /**
- * Turns site paths written in post text into clickable links.
+ * Turns site paths written in post text into clickable links with readable
+ * link text.
  *
  * Posts are plain-text frontmatter, so internal links are written as paths
- * ("See /insights/<slug>", "send a message at /contact") or, in some older
- * posts, as markdown links ("[Title](/insights/<slug>)"). This renders both
- * as links, plus the phone number as a tap-to-call link.
+ * ("See /insights/<slug>", "send a message through /contact") or, in some
+ * older posts, as markdown links ("[Title](/insights/<slug>)"). This renders
+ * them as links:
+ * - /insights/<slug> shows the post's short title (shortTitle in the post's
+ *   frontmatter, or the title up to its first ":" or "?").
+ * - Other site pages show a readable name ("my contact page", etc.).
+ * - A bullet that is just "Label: /path" links the label itself.
+ * - Markdown links keep their own text.
+ * The phone number becomes a tap-to-call link.
  *
  * Only paths that exist on the site become links; anything else stays as
  * plain text so readers never land on a 404.
  */
 
-const STATIC_ROUTES = [
-  "/insights",
-  "/contact",
-  "/listing-fees",
-  "/checklists",
-  "/55-plus-communities",
-  "/trust-estate",
-  "/investors",
-  "/process",
-  "/service-areas",
-  "/service-areas/san-diego",
-  "/service-areas/los-angeles",
-  "/service-areas/bay-area",
-];
+const PAGE_LABELS: Record<string, string> = {
+  "/insights": "all guides",
+  "/contact": "my contact page",
+  "/listing-fees": "my listing fees page",
+  "/checklists": "my checklists page",
+  "/55-plus-communities": "San Diego 55+ communities",
+  "/trust-estate": "trust and estate sales",
+  "/investors": "investor services",
+  "/process": "my process",
+  "/service-areas": "service areas",
+  "/service-areas/san-diego": "San Diego service area",
+  "/service-areas/los-angeles": "Los Angeles service area",
+  "/service-areas/bay-area": "Bay Area service area",
+};
 
-const SITE_ROUTES = new Set<string>([
-  ...STATIC_ROUTES,
-  ...posts.map((p) => `/insights/${p.slug}`),
-  ...communityPages.map((c) => `/55-plus-communities/${c.slug}`),
+export function shortTitle(title: string) {
+  const m = title.match(/^(.+?)(: |\? )/);
+  if (!m) return title;
+  return m[2] === "? " ? `${m[1]}?` : m[1];
+}
+
+const ROUTE_LABELS = new Map<string, string>([
+  ...Object.entries(PAGE_LABELS),
+  ...posts.map((p): [string, string] => [
+    `/insights/${p.slug}`,
+    p.shortTitle || shortTitle(p.title),
+  ]),
+  ...communityPages.map((c): [string, string] => [
+    `/55-plus-communities/${c.slug}`,
+    `the ${c.name} page`,
+  ]),
 ]);
 
+function normalize(path: string) {
+  return path.replace(/\/+$/, "");
+}
+
 export function isSiteRoute(path: string) {
-  return SITE_ROUTES.has(path.replace(/\/+$/, ""));
+  return ROUTE_LABELS.has(normalize(path));
+}
+
+function labelFor(path: string) {
+  return ROUTE_LABELS.get(normalize(path)) ?? path;
 }
 
 const PHONE_TEXT = "(707) 305-6499";
@@ -49,10 +76,22 @@ const PHONE_HREF = "tel:+17073056499";
 const TOKEN =
   /\[([^\]]+)\]\((\/[a-z0-9\-/]*)\)|(^|[\s(])(\/[a-z0-9][a-z0-9-]*(?:\/[a-z0-9][a-z0-9-]*)*)|(\(707\) 305-6499)/g;
 
+// A whole bullet like "Request a probate sale plan: /contact"
+const LABEL_THEN_PATH = /^([^:.]{3,80}):\s*(\/[a-z0-9][a-z0-9\-/]*)\.?$/;
+
 const linkClass =
   "underline underline-offset-2 decoration-neutral-400 hover:decoration-neutral-900 text-neutral-900";
 
 export function RichText({ text }: { text: string }) {
+  const labelled = text.match(LABEL_THEN_PATH);
+  if (labelled && isSiteRoute(labelled[2])) {
+    return (
+      <Link href={labelled[2]} className={linkClass}>
+        {labelled[1]}
+      </Link>
+    );
+  }
+
   const out: ReactNode[] = [];
   let last = 0;
   let key = 0;
@@ -78,7 +117,7 @@ export function RichText({ text }: { text: string }) {
       out.push(
         isSiteRoute(barePath) ? (
           <Link key={key++} href={barePath} className={linkClass}>
-            {barePath}
+            {labelFor(barePath)}
           </Link>
         ) : (
           barePath
