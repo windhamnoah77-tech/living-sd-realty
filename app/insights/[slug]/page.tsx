@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { posts } from "../_posts";
+import { RichText, isReferenceSection } from "./RichText";
 
 type Params = { slug?: string | string[] };
 
@@ -174,20 +175,25 @@ export default async function InsightPage({
 
           {/* CONTENT */}
           <div className="md:col-span-8 space-y-6">
-            {post.sections.map((s) => (
-              <section key={s.h} id={sectionId(s.h)} className="card p-7">
-                <h2 className="brand-serif text-2xl">{s.h}</h2>
-                {s.p ? <p className="mt-3 text-neutral-700">{s.p}</p> : null}
+            {post.sections.map((s) => {
+              const plain = isReferenceSection(s.h);
+              const render = (t: string) => (plain ? t : <RichText text={t} />);
 
-                {s.bullets?.length ? (
-                  <ul className="mt-4 space-y-2 text-sm text-neutral-700 list-disc pl-5">
-                    {s.bullets.map((b) => (
-                      <li key={b}>{b}</li>
-                    ))}
-                  </ul>
-                ) : null}
-              </section>
-            ))}
+              return (
+                <section key={s.h} id={sectionId(s.h)} className="card p-7">
+                  <h2 className="brand-serif text-2xl">{s.h}</h2>
+                  {s.p ? <p className="mt-3 text-neutral-700">{render(s.p)}</p> : null}
+
+                  {s.bullets?.length ? (
+                    <ul className="mt-4 space-y-2 text-sm text-neutral-700 list-disc pl-5">
+                      {s.bullets.map((b) => (
+                        <li key={b}>{render(b)}</li>
+                      ))}
+                    </ul>
+                  ) : null}
+                </section>
+              );
+            })}
 
             {/* FAQ */}
             {post.faq?.length ? (
@@ -205,7 +211,9 @@ export default async function InsightPage({
                       className="rounded-xl border border-neutral-200 bg-white p-5"
                     >
                       <div className="font-semibold text-neutral-900">{f.q}</div>
-                      <div className="mt-2 text-sm text-neutral-700">{f.a}</div>
+                      <div className="mt-2 text-sm text-neutral-700">
+                        <RichText text={f.a} />
+                      </div>
                     </div>
                   ))}
                 </div>
