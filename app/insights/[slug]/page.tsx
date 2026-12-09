@@ -136,9 +136,9 @@ export default async function InsightPage({
 
       {/* BODY */}
       <section className="page-section pt-0">
-        <div className="container grid md:grid-cols-12 gap-6 items-start">
+        <div className="container grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
           {/* TOC */}
-          <aside className="md:col-span-4">
+          <aside className="min-w-0 md:col-span-4">
             <div className="card p-6 sticky top-24">
               <div className="text-xs uppercase tracking-[0.2em] text-neutral-500">
                 On this page
@@ -174,7 +174,8 @@ export default async function InsightPage({
           </aside>
 
           {/* CONTENT */}
-          <div className="md:col-span-8 space-y-6">
+          {/* min-w-0 + overflow-wrap keep long source URLs from widening the page on phones */}
+          <div className="min-w-0 md:col-span-8 space-y-6 [overflow-wrap:anywhere]">
             {post.sections.map((s) => {
               const plain = isReferenceSection(s.h);
               const render = (t: string) => (plain ? t : <RichText text={t} />);
