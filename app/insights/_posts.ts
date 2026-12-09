@@ -5,6 +5,7 @@ import matter from "gray-matter";
 export type Post = {
   slug: string;
   title: string;
+  shortTitle?: string; // optional link text when this post is linked from other posts
   seoTitle: string;
   seoDescription: string;
   date: string; // YYYY-MM-DD
@@ -38,6 +39,7 @@ function loadPosts(): Post[] {
     return {
       slug: String(data.slug ?? slugFromFile),
       title: String(data.title ?? ""),
+      shortTitle: data.shortTitle ? String(data.shortTitle) : undefined,
       seoTitle: String(data.seoTitle ?? ""),
       seoDescription: String(data.seoDescription ?? ""),
       date: String(data.date ?? ""),
