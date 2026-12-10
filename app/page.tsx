@@ -3,6 +3,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { communities } from "./lib/communities";
 import { feeDisclosure, listingPlans, site } from "./lib/site";
+import { BUSINESS_ID, personRef, sameAs } from "./lib/schema";
 
 const title = "Sell Your San Diego Home: Trust, Estate & 55+ Sales From 1%";
 const description =
@@ -39,8 +40,15 @@ const jsonLd = [
   {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
-    name: `${site.name} · ${site.brand}`,
+    "@id": BUSINESS_ID,
+    name: site.brand,
+    alternateName: `${site.name} · ${site.brand}`,
+    description,
     url: site.url,
+    logo: `${site.url}/icon.png`,
+    founder: personRef,
+    employee: personRef,
+    ...(sameAs.length ? { sameAs } : {}),
     telephone: site.phoneTel,
     email: site.email,
     image: `${site.url}/images/placeholder-3.jpg`,
@@ -61,6 +69,7 @@ const jsonLd = [
       "San Marcos",
       "Escondido",
     ],
+    parentOrganization: { "@type": "Organization", name: "Black Label Realty" },
     knowsAbout: [
       "Trust sales",
       "Probate and estate sales",

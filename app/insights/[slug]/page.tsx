@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { posts } from "../_posts";
 import { RichText, isReferenceSection } from "./RichText";
+import { site } from "../../lib/site";
+import { businessRef, personRef } from "../../lib/schema";
 
 type Params = { slug?: string | string[] };
 
@@ -70,7 +72,13 @@ export default async function InsightPage({
     description: post.seoDescription || post.excerpt,
     datePublished: post.date,
     dateModified: post.updated || post.date,
-    mainEntityOfPage: `/insights/${post.slug}`,
+    mainEntityOfPage: `${site.url}/insights/${post.slug}`,
+    url: `${site.url}/insights/${post.slug}`,
+    image: `${site.url}/opengraph-image`,
+    author: personRef,
+    publisher: businessRef,
+    abstract: post.excerpt,
+    inLanguage: "en-US",
     articleSection: post.category,
     keywords: post.tags.join(", "),
   };
@@ -92,10 +100,19 @@ export default async function InsightPage({
             {post.title}
           </h1>
 
-          <p className="mt-4 text-neutral-600 max-w-prose">{post.excerpt}</p>
+          <div className="mt-5 max-w-prose rounded-xl border border-neutral-200 bg-neutral-50 p-4">
+            <div className="text-xs font-medium uppercase tracking-wide text-neutral-500">
+              Short answer
+            </div>
+            <p className="mt-1 text-neutral-800">{post.excerpt}</p>
+          </div>
 
           <div className="mt-6 text-xs text-neutral-500">
-            Published {post.date}
+            By{" "}
+            <Link href="/about" rel="author" className="underline">
+              {site.name}
+            </Link>
+            , {site.dreAgent} · Published {post.date}
             {post.updated ? ` · Updated ${post.updated}` : ""}
           </div>
 
