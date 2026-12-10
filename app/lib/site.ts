@@ -9,6 +9,16 @@ export const site = {
   brokerAddress: "2535 Camino del Rio S #325, San Diego, CA 92108",
   url: "https://livingsandiegorealty.com",
   markets: ["San Diego", "Bay Area", "Los Angeles"],
+  /**
+   * Public profiles that describe the same agent and business. Search and AI
+   * answer engines use these (schema.org sameAs) to confirm who Noah is.
+   * Add Google Business Profile, Zillow, Instagram and LinkedIn URLs here
+   * as soon as they are confirmed; every page reads from this list.
+   */
+  profiles: [
+    { label: "Homes.com", url: "https://www.homes.com/real-estate-agents/noah-windham/zr0ynpy/" },
+    { label: "TikTok", url: "https://www.tiktok.com/@livingsdrealty" },
+  ],
 };
 
 /**

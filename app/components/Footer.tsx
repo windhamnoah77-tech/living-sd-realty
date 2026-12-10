@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { site } from "../lib/site";
 
 const links = [
   { href: "/", label: "Home" },
@@ -8,6 +9,7 @@ const links = [
   { href: "/insights", label: "Insights" },
   { href: "/checklists", label: "Free Checklists" },
   { href: "/service-areas", label: "Service Areas" },
+  { href: "/about", label: "About Noah" },
   { href: "/contact", label: "Contact" },
   { href: "/trust-estate", label: "Trust & Estate" },
   { href: "/investors", label: "Investors" },
@@ -66,6 +68,13 @@ export default function Footer() {
               </a>
             </div>
             <div>Based in San Diego County.</div>
+            {site.profiles.map((p) => (
+              <div key={p.url}>
+                <a className="underline" href={p.url} rel="me noopener" target="_blank">
+                  {p.label}
+                </a>
+              </div>
+            ))}
           </div>
         </div>
       </div>
