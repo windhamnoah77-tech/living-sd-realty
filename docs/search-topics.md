@@ -5,3 +5,4 @@ Target search queries for the Friday general buyer/seller posts. Kept outside co
 | Date | Target query | Source | Post slug |
 |---|---|---|---|
 | 2026-12-04 | how much does it cost to sell a house in San Diego | List (backup seller topic #1); Search Console top queries were trust/FHA/divorce only; questions from search results | cost-to-sell-a-house-san-diego |
+| 2026-12-11 | best time to sell a house in San Diego | List (backup seller topic #2); Search Console dataset could not be read this run; questions from search results (best month, winter selling, wait for spring) | best-time-to-sell-a-house-san-diego |
