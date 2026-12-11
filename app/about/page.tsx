@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { Metadata } from "next";
 import { site } from "../lib/site";
 import { personSchema } from "../lib/schema";
@@ -50,12 +51,22 @@ export default function AboutPage() {
       <section className="page-section">
         <div className="container max-w-3xl">
           <span className="pill">About</span>
-          <h1 className="mt-5 text-4xl md:text-5xl leading-tight brand-serif">
-            Noah Windham
-          </h1>
-          <p className="mt-2 text-neutral-600">
-            Real estate agent · {site.dreAgent} · {site.dreBroker}
-          </p>
+          <div className="mt-5 flex flex-col sm:flex-row sm:items-center gap-6">
+            <Image
+              src="/images/noah-windham-headshot.jpg"
+              alt="Noah Windham, San Diego real estate agent"
+              width={160}
+              height={160}
+              priority
+              className="rounded-2xl object-cover w-32 h-32 sm:w-40 sm:h-40"
+            />
+            <div>
+              <h1 className="text-4xl md:text-5xl leading-tight brand-serif">Noah Windham</h1>
+              <p className="mt-2 text-neutral-600">
+                Real estate agent · {site.dreAgent} · {site.dreBroker}
+              </p>
+            </div>
+          </div>
 
           <div className="mt-6 max-w-prose rounded-xl border border-neutral-200 bg-neutral-50 p-4">
             <div className="text-xs font-medium uppercase tracking-wide text-neutral-500">

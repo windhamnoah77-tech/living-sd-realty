@@ -51,7 +51,7 @@ const jsonLd = [
     ...(sameAs.length ? { sameAs } : {}),
     telephone: site.phoneTel,
     email: site.email,
-    image: `${site.url}/images/placeholder-3.jpg`,
+    image: `${site.url}/images/noah-windham-headshot.jpg`,
     address: {
       "@type": "PostalAddress",
       streetAddress: "2535 Camino del Rio S #325",
@@ -555,12 +555,11 @@ export default function HomePage() {
       <section className="page-section">
         <div className="container grid md:grid-cols-3 gap-6 items-start">
           <Image
-            src="/images/placeholder-3.jpg"
+            src="/images/noah-windham-headshot.jpg"
             alt="Noah Windham, San Diego trust, estate and 55+ community real estate agent"
             width={400}
             height={400}
             className="rounded-2xl object-cover w-full aspect-square"
-            style={{ objectPosition: "center 0%" }}
           />
 
           <div className="card p-7">
