@@ -17,6 +17,10 @@ export const site = {
    */
   profiles: [
     { label: "Homes.com", url: "https://www.homes.com/real-estate-agents/noah-windham/zr0ynpy/" },
+    { label: "Google Business Profile", url: "https://www.google.com/maps?cid=14663162653583601751" },
+    { label: "Zillow", url: "https://www.zillow.com/profile/noahwindham77" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/noahwindham/" },
+    { label: "Instagram", url: "https://www.instagram.com/livingsdrealty/" },
     { label: "TikTok", url: "https://www.tiktok.com/@livingsdrealty" },
   ],
 };
