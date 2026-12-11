@@ -13,6 +13,7 @@ export const personSchema = {
   name: site.name,
   jobTitle: "Real Estate Agent",
   url: `${site.url}/about`,
+  image: `${site.url}/images/noah-windham-headshot.jpg`,
   telephone: site.phoneTel,
   email: site.email,
   ...(sameAs.length ? { sameAs } : {}),
@@ -51,6 +52,7 @@ export const personRef = {
   "@id": PERSON_ID,
   name: site.name,
   url: `${site.url}/about`,
+  image: `${site.url}/images/noah-windham-headshot.jpg`,
 };
 
 export const businessRef = {
