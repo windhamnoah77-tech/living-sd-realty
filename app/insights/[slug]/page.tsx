@@ -272,7 +272,7 @@ export default async function InsightPage({
                   href="/insights"
                   className="px-5 py-3 rounded-2xl border border-white/40 text-white hover:border-white transition"
                 >
-                  All Seller Guides
+                  All Insights
                 </Link>
               </div>
             </section>

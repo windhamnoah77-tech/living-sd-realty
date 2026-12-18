@@ -519,7 +519,7 @@ export default function HomePage() {
                 Explore Service Areas
               </Link>
               <Link className="underline" href="/insights">
-                Read Seller Guides
+                Read Insights
               </Link>
               <Link className="underline" href="/contact">
                 Get My Home&apos;s Value
