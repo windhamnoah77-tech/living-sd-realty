@@ -3,19 +3,19 @@ import type { Metadata } from "next";
 import ChecklistOffer from "../components/ChecklistOffer";
 
 export const metadata: Metadata = {
-  title: "San Diego Trust & Probate Real Estate | Trustees & Executors",
+  title: "Trust Sale Realtor in San Diego | Trust & Probate Real Estate",
   description:
     "Trust and estate real estate guidance for trustees and executors: defensible pricing, disciplined disclosures, attorney/CPA coordination, and a clean file from list to close.",
   alternates: { canonical: "/trust-estate" },
   openGraph: {
-    title: "San Diego Trust & Probate Real Estate | Trustees & Executors",
+    title: "Trust Sale Realtor in San Diego | Trust & Probate Real Estate",
     description:
       "Trust and estate real estate guidance for trustees and executors: defensible pricing, disciplined disclosures, attorney/CPA coordination, and a clean file from list to close.",
     url: "/trust-estate",
     type: "website",
   },
   twitter: {
-    title: "San Diego Trust & Probate Real Estate | Trustees & Executors",
+    title: "Trust Sale Realtor in San Diego | Trust & Probate Real Estate",
     description:
       "Trust and estate real estate guidance for trustees and executors: defensible pricing, disciplined disclosures, clean execution.",
   },
@@ -102,8 +102,8 @@ export default function TrustEstatePage() {
             <span className="pill">Trust & Estate · Trustees · Executors</span>
 
             <h1 className="mt-5 text-4xl md:text-5xl leading-tight brand-serif">
-              Trust &amp; Estate Real Estate in San Diego: Built for Fiduciary-Level
-              Decisions.
+              Trust Sale Realtor in San Diego: Trust &amp; Estate Sales Built for
+              Fiduciary-Level Decisions.
             </h1>
 
             <p className="mt-4 text-neutral-600 max-w-prose">
