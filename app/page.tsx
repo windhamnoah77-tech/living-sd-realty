@@ -299,6 +299,9 @@ export default function HomePage() {
                   <Link className="underline" href="/trust-estate">
                     Trust &amp; Probate Sales
                   </Link>
+                  <Link className="underline" href="/probate-realtor-san-diego">
+                    San Diego Probate Realtor
+                  </Link>
                   <Link className="underline" href="/55-plus-communities">
                     55+ Community Sales
                   </Link>

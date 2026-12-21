@@ -3,19 +3,19 @@ import type { Metadata } from "next";
 import ChecklistOffer from "../components/ChecklistOffer";
 
 export const metadata: Metadata = {
-  title: "Trust & Estate Real Estate | Trustees & Executors",
+  title: "San Diego Trust & Probate Real Estate | Trustees & Executors",
   description:
     "Trust and estate real estate guidance for trustees and executors: defensible pricing, disciplined disclosures, attorney/CPA coordination, and a clean file from list to close.",
   alternates: { canonical: "/trust-estate" },
   openGraph: {
-    title: "Trust & Estate Real Estate | Trustees & Executors",
+    title: "San Diego Trust & Probate Real Estate | Trustees & Executors",
     description:
       "Trust and estate real estate guidance for trustees and executors: defensible pricing, disciplined disclosures, attorney/CPA coordination, and a clean file from list to close.",
     url: "/trust-estate",
     type: "website",
   },
   twitter: {
-    title: "Trust & Estate Real Estate | Trustees & Executors",
+    title: "San Diego Trust & Probate Real Estate | Trustees & Executors",
     description:
       "Trust and estate real estate guidance for trustees and executors: defensible pricing, disciplined disclosures, clean execution.",
   },
@@ -132,6 +132,12 @@ export default function TrustEstatePage() {
                 Noah Windham · CA DRE #02227646 · Black Label Realty · CA DRE #02254507
               </div>
               <div>San Diego base · Bay Area & Los Angeles by request.</div>
+              <div>
+                Executor or heir?{" "}
+                <Link href="/probate-realtor-san-diego" className="underline">
+                  See how I handle probate sales
+                </Link>
+              </div>
             </div>
           </div>
 
