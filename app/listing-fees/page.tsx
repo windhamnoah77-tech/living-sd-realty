@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import ProceedsCalculator from "./ProceedsCalculator";
 import { feeDisclosure, listingPlans, site } from "../lib/site";
 
-const title = "1% Listing Fee in San Diego: Full-Service Plans From 1%";
+const title = "1% Listing Fee in San Diego: Low-Fee, Full-Service Listings";
 const description =
   "Sell your San Diego home with a full MLS listing starting at 1%. Compare what each plan includes and estimate your net proceeds.";
 

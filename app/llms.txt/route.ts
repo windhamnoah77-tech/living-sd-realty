@@ -21,6 +21,7 @@ export function GET() {
     "",
     "## Core pages",
     `- [About Noah Windham](${u}/about): Who Noah is, license numbers, and what he focuses on.`,
+    `- [Sell my house in San Diego](${u}/sell-my-house-san-diego): How Noah lists and sells homes anywhere in San Diego County, steps, costs and FAQs.`,
     `- [San Diego probate realtor](${u}/probate-realtor-san-diego): How Noah sells probate and inherited homes across San Diego County, with or without court confirmation.`,
     `- [Trust and estate sales](${u}/trust-estate): How Noah handles trust, probate and estate home sales for trustees and executors.`,
     `- [55+ communities](${u}/55-plus-communities): Guides to San Diego County 55+ communities and selling a home in one.`,
