@@ -1,6 +1,9 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
+import QuickPriceForm from "../components/QuickPriceForm";
+import ProofCard from "../components/ProofCard";
+import Reviews from "../components/Reviews";
 import { feeDisclosure, site } from "../lib/site";
 import { BUSINESS_ID, personRef } from "../lib/schema";
 
@@ -141,7 +144,7 @@ export default function SellMyHousePage() {
             </div>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link
-                href="/contact"
+                href="#price-range"
                 className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
                 Get my price range
@@ -167,6 +170,16 @@ export default function SellMyHousePage() {
           />
         </div>
       </section>
+
+      {/* QUICK PRICE RANGE + PROOF */}
+      <section id="price-range" className="page-section pt-0 scroll-mt-24">
+        <div className="container grid md:grid-cols-2 gap-6 items-start">
+          <QuickPriceForm source="sell-my-house" />
+          <ProofCard />
+        </div>
+      </section>
+
+      <Reviews />
 
       <section className="page-section pt-0">
         <div className="container">

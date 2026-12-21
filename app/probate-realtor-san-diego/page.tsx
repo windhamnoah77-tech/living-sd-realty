@@ -2,6 +2,9 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import ChecklistOffer from "../components/ChecklistOffer";
+import QuickPriceForm from "../components/QuickPriceForm";
+import ProofCard from "../components/ProofCard";
+import Reviews from "../components/Reviews";
 import { feeDisclosure, site } from "../lib/site";
 import { BUSINESS_ID, personRef } from "../lib/schema";
 
@@ -151,7 +154,7 @@ export default function ProbateRealtorPage() {
             </div>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link
-                href="/contact"
+                href="#price-range"
                 className="px-5 py-3 rounded-2xl border border-gold bg-gold text-black hover:bg-gold-dark hover:border-gold-dark transition"
               >
                 Get a probate price range
@@ -177,6 +180,16 @@ export default function ProbateRealtorPage() {
           />
         </div>
       </section>
+
+      {/* QUICK PRICE RANGE + PROOF */}
+      <section id="price-range" className="page-section pt-0 scroll-mt-24">
+        <div className="container grid md:grid-cols-2 gap-6 items-start">
+          <QuickPriceForm source="probate" />
+          <ProofCard />
+        </div>
+      </section>
+
+      <Reviews />
 
       <section className="page-section pt-0">
         <div className="container">
