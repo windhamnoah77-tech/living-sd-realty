@@ -50,6 +50,18 @@ export default function QuickPriceForm({
                 ).toString(),
               });
               if (!res.ok) throw new Error(String(res.status));
+              // Also email Noah right away (the Netlify form keeps the record).
+              await fetch("/api/contact", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                  name: String(data.get("name") || ""),
+                  phone: String(data.get("phone") || ""),
+                  address: String(data.get("address") || ""),
+                  role: `Price range request (${source || "site"})`,
+                  message: "Requested a price range from the short form. Call back within one business day.",
+                }),
+              }).catch(() => undefined);
               trackEvent("generate_lead", { form: "price-range", page_path: window.location.pathname });
               form.reset();
               setStatus("done");

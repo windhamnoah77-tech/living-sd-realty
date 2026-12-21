@@ -39,16 +39,17 @@ export async function POST(req: Request) {
     const body = (await req.json()) as Payload;
 
     // Basic validation (keep it strict)
-    if (!body.email || !body.message) {
+    // A message needs a way to reply (email or phone) and something to act on.
+    if (!(body.email || body.phone) || !(body.message || body.address)) {
       return NextResponse.json(
-        { ok: false, error: "Email and message are required." },
+        { ok: false, error: "Email or phone, and a message or address, are required." },
         { status: 400 }
       );
     }
 
     const resend = new Resend(apiKey);
 
-    const subject = `New site inquiry: ${body.role || "Contact"} (${body.email})`;
+    const subject = `New site inquiry: ${body.role || "Contact"} (${body.email || body.phone})`;
 
     const html = `
       <div style="font-family: ui-sans-serif, system-ui; line-height:1.45">
@@ -71,7 +72,7 @@ export async function POST(req: Request) {
     const { data, error } = await resend.emails.send({
       from: fromEmail,
       to: [toEmail],
-      replyTo: body.email,
+      ...(body.email ? { replyTo: body.email } : {}),
       subject,
       html,
     });
