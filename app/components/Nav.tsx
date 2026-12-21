@@ -9,6 +9,7 @@ const links = [
   { href: "/trust-estate", label: "Trust & Estate" },
   { href: "/55-plus-communities", label: "55+ Communities" },
   { href: "/listing-fees", label: "1% Listing" },
+  { href: "/case-studies", label: "Case Studies" },
   { href: "/insights", label: "Insights" },
   { href: "/investors", label: "Investors" },
   { href: "/contact", label: "Contact" },

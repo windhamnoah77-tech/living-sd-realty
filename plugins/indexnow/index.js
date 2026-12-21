@@ -10,7 +10,13 @@ const path = require("path");
 const SITE_URL = "https://livingsandiegorealty.com";
 const KEY = "0f130e323e357632440e158052a97d59"; // must match public/0f130e323e357632440e158052a97d59.txt
 const RECENT_DAYS = 14;
-const CORE_PATHS = ["/", "/insights", "/about"];
+const CORE_PATHS = [
+  "/",
+  "/insights",
+  "/about",
+  "/case-studies",
+  "/case-studies/how-fast-homes-sell-san-diego",
+];
 
 function recentInsightUrls(postsDir) {
   if (!fs.existsSync(postsDir)) return [];

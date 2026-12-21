@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
+import { caseStudies } from "./lib/caseStudies";
 import { communityPages } from "./lib/communities";
 
 // No trailing slash
@@ -64,6 +65,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/service-areas`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}/service-areas/san-diego`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
 
+    { url: `${SITE_URL}/case-studies`, lastModified: new Date(caseStudies[0].published), changeFrequency: "monthly", priority: 0.8 },
+    ...caseStudies.map((c) => ({
+      url: `${SITE_URL}/case-studies/${c.slug}`,
+      lastModified: new Date(c.published),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
     { url: `${SITE_URL}/insights`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/checklists`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.7 },
 

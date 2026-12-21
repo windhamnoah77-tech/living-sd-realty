@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
-import DaysOnMarketCaseStudy from "./components/DaysOnMarketCaseStudy";
+import CaseStudyTeaser from "./components/CaseStudyTeaser";
 import { communities } from "./lib/communities";
 import { feeDisclosure, listingPlans, site } from "./lib/site";
 import { BUSINESS_ID, personRef, sameAs } from "./lib/schema";
@@ -322,7 +322,7 @@ export default function HomePage() {
             </div>
 
             <div className="mt-10">
-              <DaysOnMarketCaseStudy />
+              <CaseStudyTeaser />
             </div>
 
             <div className="mt-10 text-xs uppercase tracking-[0.2em] text-neutral-500">
