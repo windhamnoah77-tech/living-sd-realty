@@ -69,9 +69,10 @@ export default function DaysOnMarketCaseStudy() {
       </div>
 
       <p className="mt-7 text-xs text-neutral-400">
-        Days from listing to pending. My figure is the average of these two listings, made with my
-        previous brokerage. County figure: detached homes, September 2025, Greater San Diego
-        Association of REALTORS®. Past results do not guarantee how quickly another home will sell.
+        Days from listing to pending. My figure is the average of these two listings, made through
+        R.B. Haley, Inc., my brokerage at the time. County figure: detached homes, September 2025,
+        Greater San Diego Association of REALTORS®. Past results do not guarantee how quickly
+        another home will sell.
       </p>
     </div>
   );
