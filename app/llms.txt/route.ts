@@ -1,4 +1,5 @@
 import { posts } from "../insights/_posts";
+import { caseStudies } from "../lib/caseStudies";
 import { communityPages } from "../lib/communities";
 import { site } from "../lib/site";
 
@@ -26,6 +27,9 @@ export function GET() {
     `- [Free checklists](${u}/checklists): Printable checklists for trustees, executors, 55+ sellers and divorce sales.`,
     `- [Process](${u}/process): Step-by-step process from first call to closing.`,
     `- [Contact](${u}/contact): Request a price range or a call.`,
+    "",
+    "## Case studies",
+    ...caseStudies.map((c) => `- [${c.title}](${u}/case-studies/${c.slug}): ${c.excerpt}`),
     "",
     "## 55+ community guides",
     ...communityPages.map((c) => `- [${c.name}](${u}/55-plus-communities/${c.slug})`),
