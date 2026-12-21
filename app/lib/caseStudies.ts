@@ -6,9 +6,9 @@ export const caseStudies = [
   {
     slug: "how-fast-homes-sell-san-diego",
     label: "Time on market",
-    title: "Two Homes Listed the Same Day. Both Pending Within 17 Days.",
+    title: "My Listings Averaged 12.5 Days on Market. The County Averaged 41.",
     excerpt:
-      "Two San Diego homes went on the market on September 17, 2025. One was pending in 8 days and the other in 17, an average of 12.5 days.",
+      "The San Diego homes I listed in September 2025 went pending in an average of 12.5 days. Houses across San Diego County averaged 41 days that month.",
     published: "2026-12-21",
   },
   {
@@ -34,4 +34,4 @@ export const averageDaysToPending =
 export const COUNTY_AVERAGE_DAYS = 41;
 
 export const timeOnMarketNote =
-  "Days from listing to pending. My figure is the average of these two listings, made through R.B. Haley, Inc., my brokerage at the time. County figure: detached homes, September 2025, Greater San Diego Association of REALTORS®. Past results do not guarantee how quickly another home will sell.";
+  "Days from listing to pending. My figure is the average for the homes I listed in September 2025 through R.B. Haley, Inc., my brokerage at the time. County figure: detached homes, September 2025, Greater San Diego Association of REALTORS®. Past results do not guarantee how quickly another home will sell.";
