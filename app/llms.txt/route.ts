@@ -25,7 +25,6 @@ export function GET() {
     `- [Listing fees](${u}/listing-fees): Listing plans from 1% to 3% and what each includes.`,
     `- [Free checklists](${u}/checklists): Printable checklists for trustees, executors, 55+ sellers and divorce sales.`,
     `- [Process](${u}/process): Step-by-step process from first call to closing.`,
-    `- [Results](${u}/results): Case study of two San Diego listings, with list, pending and closing dates.`,
     `- [Contact](${u}/contact): Request a price range or a call.`,
     "",
     "## 55+ community guides",

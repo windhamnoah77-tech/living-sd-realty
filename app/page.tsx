@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
+import DaysOnMarketCaseStudy from "./components/DaysOnMarketCaseStudy";
 import { communities } from "./lib/communities";
 import { feeDisclosure, listingPlans, site } from "./lib/site";
 import { BUSINESS_ID, personRef, sameAs } from "./lib/schema";
@@ -318,6 +319,10 @@ export default function HomePage() {
                 <li>Disclosures, timelines and terms handled carefully, from listing to close</li>
                 <li>Full-service listings starting at 1%</li>
               </ul>
+            </div>
+
+            <div className="mt-10">
+              <DaysOnMarketCaseStudy />
             </div>
 
             <div className="mt-10 text-xs uppercase tracking-[0.2em] text-neutral-500">
