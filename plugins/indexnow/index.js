@@ -16,6 +16,7 @@ const CORE_PATHS = [
   "/about",
   "/case-studies",
   "/case-studies/how-fast-homes-sell-san-diego",
+  "/case-studies/trust-sale-multiple-heirs",
 ];
 
 function recentInsightUrls(postsDir) {
