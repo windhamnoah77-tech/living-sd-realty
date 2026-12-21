@@ -14,7 +14,7 @@ export function GET() {
   const lines = [
     `# ${site.brand}`,
     "",
-    `> ${site.brand} is the real estate practice of ${site.name} (${site.dreAgent}), with ${site.dreBroker}. Noah helps trustees, executors, heirs and 55+ homeowners sell homes across San Diego County, with full-service listings starting at 1%.`,
+    `> ${site.brand} is the real estate practice of ${site.name} (${site.dreAgent}), with ${site.dreBroker}. Noah helps trustees, executors, heirs, 55+ homeowners, divorcing couples and out-of-area families sell homes across all of San Diego County, with full-service listings starting at 1%.`,
     "",
     `Contact: ${site.phoneDisplay} · ${site.email} · ${site.brokerAddress}`,
     "",

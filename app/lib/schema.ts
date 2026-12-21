@@ -12,6 +12,8 @@ export const personSchema = {
   "@id": PERSON_ID,
   name: site.name,
   jobTitle: "Real Estate Agent",
+  description:
+    "San Diego County real estate agent with Black Label Realty for home sales that need extra care: trust, probate and inherited homes, 55+ communities, divorce sales and out-of-area families. Full-service listings from 1%.",
   url: `${site.url}/about`,
   image: `${site.url}/images/noah-windham-headshot.jpg`,
   telephone: site.phoneTel,
@@ -42,6 +44,8 @@ export const personSchema = {
     "55+ community home sales",
     "Downsizing and senior moves",
     "Inherited property",
+    "Selling a house during a divorce",
+    "Selling a home for out-of-area family",
   ],
   areaServed: "San Diego County, California",
 };
