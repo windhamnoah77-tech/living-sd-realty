@@ -262,6 +262,23 @@ export default async function InsightPage({
                 </Link>
 
                 <Link
+                  href={
+                    post.category === "Trust & Estate"
+                      ? "/probate-realtor-san-diego"
+                      : post.category === "Investors"
+                        ? "/investors"
+                        : "/sell-my-house-san-diego"
+                  }
+                  className="px-5 py-3 rounded-2xl border border-white/40 text-white hover:border-white transition"
+                >
+                  {post.category === "Trust & Estate"
+                    ? "Probate & Trust Sales"
+                    : post.category === "Investors"
+                      ? "Investor Services"
+                      : "How I Sell Your Home"}
+                </Link>
+
+                <Link
                   href="/listing-fees"
                   className="px-5 py-3 rounded-2xl border border-white/40 text-white hover:border-white transition"
                 >

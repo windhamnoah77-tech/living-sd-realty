@@ -2,9 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Service Areas | Trust & Estate + Investor Real Estate | Living San Diego Realty",
+  title: "Service Areas | San Diego County Realtor for Sellers | Living San Diego Realty",
   description:
-    "Service areas for trustees, executors, families, and investors: San Diego first, Bay Area and Los Angeles by request. Defensible pricing, clean execution, and disciplined negotiation.",
+    "Noah Windham sells homes across all of San Diego County for homeowners, trustees, executors and families, with investors and Bay Area or Los Angeles referrals by request.",
   alternates: { canonical: "/service-areas" },
 };
 

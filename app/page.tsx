@@ -6,9 +6,9 @@ import { communities } from "./lib/communities";
 import { feeDisclosure, listingPlans, site } from "./lib/site";
 import { BUSINESS_ID, personRef, sameAs } from "./lib/schema";
 
-const title = "Sell Your San Diego Home: Trust, Estate & 55+ Sales From 1%";
+const title = "San Diego Realtor for Home Sellers: Trust, Estate & 55+ Sales From 1%";
 const description =
-  "Selling a San Diego home in a trust, an estate, or a 55+ community? Noah Windham handles the whole sale. Full-service listings starting at 1%.";
+  "San Diego realtor Noah Windham helps homeowners sell anywhere in San Diego County, with a focus on trust, probate, 55+ and divorce sales. Full-service listings starting at 1%.";
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | Living San Diego Realty` },
@@ -113,10 +113,10 @@ export default function HomePage() {
       <section className="page-section pt-3 md:pt-5">
         <div className="container grid md:grid-cols-2 gap-10 items-center">
           <div>
-            <span className="pill">Trust & Estate · 55+ Communities · San Diego County</span>
+            <span className="pill">San Diego Realtor · Trust & Estate · 55+ · All of San Diego County</span>
 
             <h1 className="mt-5 text-4xl md:text-5xl leading-tight brand-serif">
-              Selling a San Diego Home in a Trust, Estate, or 55+ Community? I Handle All of It.
+              San Diego Realtor for Home Sellers. Trust, Estate and 55+ Sales Handled Start to Finish.
             </h1>
 
             <p className="mt-4 text-lg text-neutral-900">
@@ -124,9 +124,10 @@ export default function HomePage() {
             </p>
 
             <p className="mt-3 text-neutral-600 max-w-prose">
-              I help trustees, families and longtime owners sell with a clear price,
-              a clear plan and one person managing the details, from prep and
-              disclosures to the move and closing.
+              I help homeowners, trustees and families sell anywhere in San Diego County
+              with a clear price, a clear plan and one person managing the details, from
+              prep and disclosures to the move and closing. Selling a home in a trust, an
+              estate or a 55+ community? That&apos;s my specialty.
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3">
@@ -298,6 +299,9 @@ export default function HomePage() {
                 <div className="mt-5 flex flex-wrap gap-x-4 gap-y-2 text-sm">
                   <Link className="underline" href="/trust-estate">
                     Trust &amp; Probate Sales
+                  </Link>
+                  <Link className="underline" href="/sell-my-house-san-diego">
+                    Sell My House in San Diego
                   </Link>
                   <Link className="underline" href="/probate-realtor-san-diego">
                     San Diego Probate Realtor
