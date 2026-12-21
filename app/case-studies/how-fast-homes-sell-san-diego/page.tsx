@@ -9,9 +9,9 @@ const slug = "how-fast-homes-sell-san-diego";
 const study = caseStudies.find((c) => c.slug === slug)!;
 const path = `/case-studies/${slug}`;
 
-const title = "How Fast Do Homes Sell in San Diego? A Two-Home Case Study";
+const title = "How Fast Do Homes Sell in San Diego? A Time on Market Case Study";
 const description =
-  "Two San Diego homes listed the same day went pending in 8 and 17 days, an average of 12.5, when the county average for houses was 41 days.";
+  "Noah Windham's September 2025 San Diego listings went pending in an average of 12.5 days, when the county average for houses was 41 days.";
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | Living San Diego Realty` },
@@ -42,8 +42,8 @@ const faqs = [
     a: "In November 2026, houses in San Diego County averaged 38 days from listing to an accepted offer, and condos and townhomes averaged 51, according to the Greater San Diego Association of REALTORS®. Closing comes after that.",
   },
   {
-    q: "How long did these two sales take from listing to closing?",
-    a: "Both homes closed within six weeks of going on the market. They were listed on September 17, 2025, and both sales closed before the end of October.",
+    q: "How long did these sales take from listing to closing?",
+    a: "The homes closed within six weeks of going on the market. They were listed on September 17, 2025, and the sales closed before the end of October.",
   },
   {
     q: "What does pending mean?",
@@ -51,7 +51,7 @@ const faqs = [
   },
   {
     q: "Will my home sell in 12.5 days?",
-    a: "It might take less time or more. It depends on the home, the price, the condition and the time of year. Two sales show what happened with those homes, and they don't predict yours. I can show you how long similar homes near you have taken.",
+    a: "It might take less time or more. It depends on the home, the price, the condition and the time of year. These results show what happened with those homes, and they don't predict yours. I can show you how long similar homes near you have taken.",
   },
 ];
 
@@ -110,8 +110,7 @@ export default function TimeOnMarketCaseStudyPage() {
                 Short answer
               </div>
               <p className="mt-1 text-neutral-800">
-                {study.excerpt} Houses across San Diego County averaged 41 days that month. Both
-                sales closed before the end of October.
+                {study.excerpt} The sales closed before the end of October.
               </p>
             </div>
             <div className="mt-5 text-xs text-neutral-500">
