@@ -4,3 +4,7 @@
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
+
+# Tells Bing and other IndexNow engines about new guides after each live deploy.
+[[plugins]]
+  package = "./plugins/indexnow"
