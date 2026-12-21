@@ -1,4 +1,7 @@
-/** Case studies listed on /case-studies, newest first. Each has its own page folder. */
+/**
+ * Case studies listed on /case-studies, each with its own page folder. The
+ * homepage teaser shows the first one next to the time-on-market numbers.
+ */
 export const caseStudies = [
   {
     slug: "how-fast-homes-sell-san-diego",
@@ -6,6 +9,14 @@ export const caseStudies = [
     title: "Two Homes Listed the Same Day. Both Pending Within 17 Days.",
     excerpt:
       "Two San Diego homes went on the market on September 17, 2025. One was pending in 8 days and the other in 17, an average of 12.5 days.",
+    published: "2026-12-21",
+  },
+  {
+    slug: "trust-sale-multiple-heirs",
+    label: "Trust sale",
+    title: "Multiple Heirs, Deferred Maintenance, Clean Close.",
+    excerpt:
+      "A home held in a trust, several heirs and a list of overdue repairs. We settled the prep and pricing first, then kept the marketing and offers organized through closing.",
     published: "2026-12-21",
   },
 ];
