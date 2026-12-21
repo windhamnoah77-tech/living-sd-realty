@@ -6,7 +6,7 @@ import { personSchema } from "../lib/schema";
 
 const title = "About Noah Windham | San Diego Trust, Probate & 55+ Home Sales";
 const description =
-  "Noah Windham (CA DRE #02227646) is a San Diego real estate agent with Black Label Realty who helps trustees, executors and 55+ homeowners sell homes across San Diego County.";
+  "Noah Windham (CA DRE #02227646) is a real estate agent with Black Label Realty who helps trustees, executors, 55+ homeowners, divorcing couples and out-of-area families sell homes across all of San Diego County, with full-service listings from 1%.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -34,6 +34,18 @@ const focus = [
     p: "Homeowners and their families selling in age-restricted communities such as Ocean Hills Country Club and Oceana, including HOA rules, buyer qualification and managing the move.",
     href: "/55-plus-communities",
     link: "San Diego 55+ community guides",
+  },
+  {
+    h: "Divorce sales",
+    p: "Spouses selling a shared home during or after a divorce: one neutral plan, equal updates to both sides and their attorneys, and pricing backed by comparable sales.",
+    href: "/insights/selling-a-house-during-divorce-san-diego",
+    link: "Selling a house during a divorce in San Diego",
+  },
+  {
+    h: "Out-of-area families",
+    p: "Families who live outside San Diego and need one local person to handle the cleanout, repairs, showings and paperwork, with written updates at every step.",
+    href: "/insights/selling-parents-home-assisted-living-memory-care-san-diego",
+    link: "Selling a parent's home after a move to assisted living",
   },
 ];
 
@@ -73,10 +85,11 @@ export default function AboutPage() {
               Short answer
             </div>
             <p className="mt-1 text-neutral-800">
-              I&apos;m a licensed California real estate agent with Black Label Realty, based in
-              San Diego. I focus on three kinds of sales: homes held in a living trust, probate
-              and inherited homes, and homes in 55+ communities. I run {site.brand} and write
-              every guide on this site.
+              I&apos;m a licensed California real estate agent with Black Label Realty, serving all
+              of San Diego County. I focus on home sales that need extra care: homes held in a
+              living trust, probate and inherited homes, homes in 55+ communities, sales during a
+              divorce, and homes sold by family who live out of the area. Full-service listings
+              start at 1%. I run {site.brand} and write every guide on this site.
             </p>
           </div>
 
