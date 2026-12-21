@@ -50,6 +50,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: `${SITE_URL}/`, lastModified: new Date(), changeFrequency: "weekly", priority: 1.0 },
 
+    { url: `${SITE_URL}/probate-realtor-san-diego`, lastModified: new Date("2026-12-21"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/trust-estate`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/listing-fees`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/55-plus-communities`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.9 },

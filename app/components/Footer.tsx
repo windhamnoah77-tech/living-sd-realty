@@ -13,6 +13,7 @@ const links = [
   { href: "/about", label: "About Noah" },
   { href: "/contact", label: "Contact" },
   { href: "/trust-estate", label: "Trust & Estate" },
+  { href: "/probate-realtor-san-diego", label: "Probate Realtor" },
   { href: "/investors", label: "Investors" },
 ];
 
