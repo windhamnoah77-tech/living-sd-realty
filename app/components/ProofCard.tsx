@@ -1,5 +1,6 @@
 import Link from "next/link";
 import TimeOnMarketStat from "./TimeOnMarketStat";
+import { timeOnMarketNote } from "../lib/caseStudies";
 import { site } from "../lib/site";
 
 const DRE_LOOKUP = "https://www2.dre.ca.gov/PublicASP/pplinfo.asp?License_id=02227646";
@@ -18,11 +19,16 @@ export default function ProofCard() {
         </li>
         <li>Brokered by {site.dreBroker}</li>
         <li>
+          <Link className="underline" href="/case-studies/how-fast-homes-sell-san-diego">
+            Read the case study
+          </Link>{" "}
+          ·{" "}
           <Link className="underline" href="/case-studies">
-            Read the case studies
+            see all case studies
           </Link>
         </li>
       </ul>
+      <p className="mt-6 text-xs text-neutral-400">{timeOnMarketNote}</p>
     </div>
   );
 }
