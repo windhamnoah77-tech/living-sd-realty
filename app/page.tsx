@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
-import CaseStudyTeaser from "./components/CaseStudyTeaser";
 import QuickPriceForm from "./components/QuickPriceForm";
 import ProofCard from "./components/ProofCard";
 import Reviews from "./components/Reviews";
@@ -339,10 +338,6 @@ export default function HomePage() {
                 <li>Disclosures, timelines and terms handled carefully, from listing to close</li>
                 <li>Full-service listings starting at 1%</li>
               </ul>
-            </div>
-
-            <div className="mt-10">
-              <CaseStudyTeaser />
             </div>
 
             <div className="mt-10 text-xs uppercase tracking-[0.2em] text-neutral-500">

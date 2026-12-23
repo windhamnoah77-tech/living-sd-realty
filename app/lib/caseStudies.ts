@@ -1,6 +1,5 @@
 /**
- * Case studies listed on /case-studies, each with its own page folder. The
- * homepage teaser shows the first one next to the time-on-market numbers.
+ * Case studies listed on /case-studies, each with its own page folder.
  */
 export const caseStudies = [
   {
