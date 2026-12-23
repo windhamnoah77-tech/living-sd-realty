@@ -3,6 +3,14 @@
  */
 export const caseStudies = [
   {
+    slug: "ocean-hills-homes-in-trusts",
+    label: "Local data",
+    title: "81% of Ocean Hills Homes Are Held in a Trust. Countywide, It's 47%.",
+    excerpt:
+      "County ownership records name a trust on 1,324 of the 1,631 homes in Ocean Hills Country Club in Oceanside. Across San Diego County, it's about 47% of houses and condos.",
+    published: "2026-12-23",
+  },
+  {
     slug: "how-fast-homes-sell-san-diego",
     label: "Time on market",
     title: "My Listings Averaged 12.5 Days on Market. The County Averaged 41.",
