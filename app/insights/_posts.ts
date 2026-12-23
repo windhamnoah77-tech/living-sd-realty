@@ -2,6 +2,12 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 
+export type PostTable = {
+  caption: string;
+  columns: string[];
+  groups: Array<{ label: string; rows: string[][] }>;
+};
+
 export type Post = {
   slug: string;
   title: string;
@@ -14,10 +20,12 @@ export type Post = {
   tags: string[];
   readingTime: string;
   excerpt: string;
+  stats?: Array<{ value: string; label: string }>; // optional headline numbers shown as tiles
   sections: Array<{
     h: string;
     p?: string;
     bullets?: string[];
+    table?: PostTable;
   }>;
   faq?: Array<{ q: string; a: string }>;
 };
@@ -48,6 +56,7 @@ function loadPosts(): Post[] {
       tags: (data.tags ?? []) as string[],
       readingTime: String(data.readingTime ?? ""),
       excerpt: String(data.excerpt ?? ""),
+      stats: data.stats ? (data.stats as Post["stats"]) : undefined,
       sections: (data.sections ?? []) as Post["sections"],
       faq: data.faq ? (data.faq as Post["faq"]) : undefined,
     } satisfies Post;

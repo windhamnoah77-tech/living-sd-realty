@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { posts } from "../_posts";
+import { PostStats, PostTable } from "./PostData";
 import { RichText, isReferenceSection } from "./RichText";
 import { site } from "../../lib/site";
 import { businessRef, personRef } from "../../lib/schema";
@@ -126,6 +127,8 @@ export default async function InsightPage({
               </span>
             ))}
           </div>
+
+          {post.stats?.length ? <PostStats stats={post.stats} /> : null}
         </div>
 
         <script
@@ -209,6 +212,8 @@ export default async function InsightPage({
                       ))}
                     </ul>
                   ) : null}
+
+                  {s.table ? <PostTable table={s.table} /> : null}
                 </section>
               );
             })}
