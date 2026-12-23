@@ -15,7 +15,7 @@ const CORE_PATHS = [
   "/insights",
   "/about",
   "/case-studies",
-  "/case-studies/ocean-hills-homes-in-trusts",
+  "/case-studies/oceana-property-tax-values",
   "/case-studies/how-fast-homes-sell-san-diego",
   "/case-studies/trust-sale-multiple-heirs",
 ];

@@ -3,11 +3,11 @@
  */
 export const caseStudies = [
   {
-    slug: "ocean-hills-homes-in-trusts",
+    slug: "oceana-property-tax-values",
     label: "Local data",
-    title: "81% of Ocean Hills Homes Are Held in a Trust. Countywide, It's 47%.",
+    title: "69% of Oceana Homes Are Taxed on Under $400,000. Countywide, It's 34%.",
     excerpt:
-      "County ownership records name a trust on 1,324 of the 1,631 homes in Ocean Hills Country Club in Oceanside. Across San Diego County, it's about 47% of houses and condos.",
+      "In Oceana, Oceanside, 1,343 of 1,949 homes have a taxable value under $400,000. When a home is inherited, that value can reset to market value.",
     published: "2026-12-28",
   },
   {

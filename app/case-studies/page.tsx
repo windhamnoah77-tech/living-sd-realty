@@ -5,7 +5,7 @@ import { site } from "../lib/site";
 
 const title = "San Diego Home Sale Case Studies";
 const description =
-  "Case studies from San Diego agent Noah Windham: time on market, a trust sale with multiple heirs, and local ownership data for home sellers.";
+  "Case studies from San Diego agent Noah Windham: time on market, a trust sale with multiple heirs, and local data for home sellers.";
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | Living San Diego Realty` },
