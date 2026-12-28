@@ -3,6 +3,14 @@
  */
 export const caseStudies = [
   {
+    slug: "oceana-property-tax-values",
+    label: "Local data",
+    title: "69% of Oceana Homes Are Taxed on Under $400,000. Countywide, It's 34%.",
+    excerpt:
+      "In Oceana, Oceanside, 1,343 of 1,949 homes have a taxable value under $400,000. When a home is inherited, that value can reset to market value.",
+    published: "2026-12-28",
+  },
+  {
     slug: "how-fast-homes-sell-san-diego",
     label: "Time on market",
     title: "My Listings Averaged 12.5 Days on Market. The County Averaged 41.",
