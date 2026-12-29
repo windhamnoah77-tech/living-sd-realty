@@ -15,6 +15,7 @@ const CORE_PATHS = [
   "/insights",
   "/about",
   "/case-studies",
+  "/case-studies/college-area-house-two-adus",
   "/case-studies/how-fast-homes-sell-san-diego",
   "/case-studies/trust-sale-multiple-heirs",
 ];
