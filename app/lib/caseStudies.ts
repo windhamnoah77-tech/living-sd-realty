@@ -7,8 +7,8 @@ export const caseStudies = [
     label: "College Area (SDSU)",
     title: "One $865,000 College Area House. Room for Two ADUs.",
     excerpt:
-      "I sold this house near SDSU on what could be added to it. In about a year, the buyer added a room, turned the detached garage into a one-bedroom ADU and got a second, three-bedroom ADU permitted and into inspections.",
-    published: "2027-01-04",
+      "I sold this house near SDSU on what could be added to it. In about a year, the buyer added a room and got permits for two ADUs: a one-bedroom garage conversion and a three-bedroom unit.",
+    published: "2026-12-29",
   },
   {
     slug: "how-fast-homes-sell-san-diego",

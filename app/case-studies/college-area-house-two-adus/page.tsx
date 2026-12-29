@@ -32,19 +32,16 @@ const changes = [
     part: "Main house",
     before: "The original house",
     after: "The same house with one more room",
-    status: "City permit closed",
   },
   {
     part: "Detached garage",
     before: "A detached garage",
     after: "A one-bedroom, one-bath ADU",
-    status: "City permit closed",
   },
   {
     part: "Second ADU",
     before: "Not there",
     after: "A three-bedroom, two-bath ADU",
-    status: "City permit issued, inspections still open",
   },
 ];
 
@@ -178,19 +175,15 @@ export default function CollegeAreaAduCaseStudyPage() {
                     <dt className="text-xs uppercase tracking-wide text-neutral-500">After</dt>
                     <dd className="mt-1 font-medium text-neutral-900">{c.after}</dd>
                   </div>
-                  <div>
-                    <dt className="text-xs uppercase tracking-wide text-neutral-500">
-                      Status, December 2026
-                    </dt>
-                    <dd className="mt-1 text-neutral-600">{c.status}</dd>
-                  </div>
                 </dl>
               </div>
             ))}
           </div>
           <p className="mt-8 max-w-prose text-neutral-600">
-            It has taken about a year so far. Together, the two ADUs are designed to add four
-            bedrooms and three bathrooms to one lot.
+            It has taken about a year so far. As of late December 2026, city records show the
+            permits closed for the added room and one of the ADUs. The other ADU has its permit, and
+            its inspections are still open. Together, the two ADUs add four bedrooms and three
+            bathrooms to one lot.
           </p>
         </div>
       </section>
