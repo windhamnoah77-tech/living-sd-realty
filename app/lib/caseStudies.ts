@@ -3,6 +3,14 @@
  */
 export const caseStudies = [
   {
+    slug: "college-area-house-two-adus",
+    label: "Buyer · College Area",
+    title: "One College Area House. Now Three Places to Live.",
+    excerpt:
+      "My client bought a house in San Diego's College Area, added a room, turned the detached garage into a one-bedroom ADU and added a second ADU with three bedrooms and two baths.",
+    published: "2027-01-04",
+  },
+  {
     slug: "how-fast-homes-sell-san-diego",
     label: "Time on market",
     title: "My Listings Averaged 12.5 Days on Market. The County Averaged 41.",
