@@ -4,10 +4,10 @@
 export const caseStudies = [
   {
     slug: "college-area-house-two-adus",
-    label: "Buyer · College Area",
-    title: "One College Area House. Now Three Places to Live.",
+    label: "College Area (SDSU)",
+    title: "One $865,000 College Area House. Room for Two ADUs.",
     excerpt:
-      "My client bought a house in San Diego's College Area, added a room, turned the detached garage into a one-bedroom ADU and added a second ADU with three bedrooms and two baths.",
+      "I sold this house near SDSU on what could be added to it. In about a year, the buyer added a room, turned the detached garage into a one-bedroom ADU and got a second, three-bedroom ADU permitted and into inspections.",
     published: "2027-01-04",
   },
   {

@@ -5,7 +5,7 @@ import { site } from "../lib/site";
 
 const title = "San Diego Home Sale Case Studies";
 const description =
-  "Case studies from home sales handled by San Diego agent Noah Windham, including a buyer who added two ADUs, time on market and a trust sale.";
+  "Case studies from home sales handled by San Diego agent Noah Windham, including a College Area house with two permitted ADUs, time on market and a trust sale.";
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | Living San Diego Realty` },

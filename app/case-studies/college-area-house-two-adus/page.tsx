@@ -8,9 +8,9 @@ const slug = "college-area-house-two-adus";
 const study = caseStudies.find((c) => c.slug === slug)!;
 const path = `/case-studies/${slug}`;
 
-const title = "Adding Two ADUs to a College Area House: A Buyer Case Study";
+const title = "Adding Two ADUs to a House Near SDSU: A Case Study";
 const description =
-  "How a San Diego buyer added a room, converted a detached garage and added a three-bedroom ADU in the College Area, and what to check before you buy.";
+  "How an $865,000 College Area house near SDSU gained a room and two permitted ADUs in about a year, and what to check before you buy one like it.";
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | Living San Diego Realty` },
@@ -22,6 +22,8 @@ export const metadata: Metadata = {
 
 const CITY_ADU_URL =
   "https://www.sandiego.gov/development-services/forms-publications/information-bulletins/400";
+const SDSU_RENTS_URL =
+  "https://sacd.sdsu.edu/financial-aid/financial-aid/eligibility/cost-of-attendance";
 const STATE_ADU_URL =
   "https://www.hcd.ca.gov/sites/default/files/docs/policy-and-research/adu-handbook-update.pdf";
 
@@ -30,17 +32,28 @@ const changes = [
     part: "Main house",
     before: "The original house",
     after: "The same house with one more room",
+    status: "City permit closed",
   },
   {
     part: "Detached garage",
     before: "A detached garage",
     after: "A one-bedroom, one-bath ADU",
+    status: "City permit closed",
   },
   {
     part: "Second ADU",
     before: "Not there",
     after: "A three-bedroom, two-bath ADU",
+    status: "City permit issued, inspections still open",
   },
+];
+
+/** SDSU's published averages, from HUD 2027 Small Area Market Rents (October 2026). */
+const rents = [
+  { label: "One bedroom in a four-bedroom home", amount: "$1,186" },
+  { label: "One bedroom in a three-bedroom home", amount: "$1,308" },
+  { label: "One bedroom in a two-bedroom home", amount: "$1,479" },
+  { label: "One-bedroom apartment", amount: "$2,447" },
 ];
 
 const checks = [
@@ -148,8 +161,9 @@ export default function CollegeAreaAduCaseStudyPage() {
         <div className="container">
           <h2 className="brand-serif text-3xl">What My Client Did With the Property.</h2>
           <p className="mt-3 max-w-prose text-neutral-600">
-            I represented the buyer. They bought a house with a detached garage in San Diego&apos;s
-            College Area, near San Diego State University, and added to it in three places.
+            I listed this College Area house near San Diego State University, and I marketed what
+            could be added to it: another room, a garage conversion and a second ADU. I also
+            represented the buyer, who paid $865,000 and went to work on all three.
           </p>
           <div className="mt-8 grid md:grid-cols-3 gap-6">
             {changes.map((c) => (
@@ -164,13 +178,44 @@ export default function CollegeAreaAduCaseStudyPage() {
                     <dt className="text-xs uppercase tracking-wide text-neutral-500">After</dt>
                     <dd className="mt-1 font-medium text-neutral-900">{c.after}</dd>
                   </div>
+                  <div>
+                    <dt className="text-xs uppercase tracking-wide text-neutral-500">
+                      Status, December 2026
+                    </dt>
+                    <dd className="mt-1 text-neutral-600">{c.status}</dd>
+                  </div>
                 </dl>
               </div>
             ))}
           </div>
           <p className="mt-8 max-w-prose text-neutral-600">
-            The two ADUs alone added four bedrooms and three bathrooms. The property now has three
-            separate places to live on one lot.
+            It has taken about a year so far. Together, the two ADUs are designed to add four
+            bedrooms and three bathrooms to one lot.
+          </p>
+        </div>
+      </section>
+
+      <section className="page-section pb-0">
+        <div className="container">
+          <h2 className="brand-serif text-3xl">What Rooms Rent for Near SDSU.</h2>
+          <p className="mt-3 max-w-prose text-neutral-600">
+            Rents near campus move around, so treat these as a starting point. They are average
+            monthly rents for ZIP codes within five miles of SDSU, not what this property earns.
+          </p>
+          <dl className="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {rents.map((r) => (
+              <div key={r.label} className="card p-6 flex flex-col-reverse justify-end">
+                <dt className="mt-2 text-sm text-neutral-600">{r.label}</dt>
+                <dd className="brand-serif text-3xl">{r.amount}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-4 text-xs text-neutral-500">
+            Source:{" "}
+            <a className="underline" href={SDSU_RENTS_URL}>
+              San Diego State University
+            </a>
+            , October 2026, using federal (HUD) 2027 rent data.
           </p>
         </div>
       </section>
@@ -242,6 +287,8 @@ export default function CollegeAreaAduCaseStudyPage() {
             </div>
           </div>
           <p className="mt-6 text-xs text-neutral-500 max-w-3xl">
+            I listed the home and represented the buyer through R.B. Haley, Inc., my brokerage at
+            the time. Permit status is from City of San Diego records updated December 23, 2026.
             ADU rules checked December 2026 against the{" "}
             <a className="underline" href={CITY_ADU_URL}>
               City of San Diego&apos;s Information Bulletin 400
