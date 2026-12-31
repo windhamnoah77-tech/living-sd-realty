@@ -5,7 +5,7 @@ import { site } from "../lib/site";
 
 const title = "San Diego Home Sale Case Studies";
 const description =
-  "Case studies from home sales handled by San Diego agent Noah Windham, including time on market and a trust sale with multiple heirs.";
+  "Case studies from home sales handled by San Diego agent Noah Windham, including a College Area house with two permitted ADUs, time on market and a trust sale.";
 
 export const metadata: Metadata = {
   title: { absolute: `${title} | Living San Diego Realty` },
@@ -44,7 +44,7 @@ export default function CaseStudiesPage() {
             San Diego Home Sale Case Studies.
           </h1>
           <p className="mt-4 text-neutral-600">
-            How past sales came together, and what sellers can take from them.
+            How past sales came together, and what buyers and sellers can take from them.
           </p>
         </div>
       </section>
